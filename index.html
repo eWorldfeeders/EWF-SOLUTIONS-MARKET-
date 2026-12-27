@@ -4,204 +4,113 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#063B2A">
-
-  <title>EWF Solution Marketplace | eWorldfeeders Global Link</title>
-
-  <meta name="description" content="Explore practical technology, AI, AgroTech, renewable energy, FinTech automation, digital transformation, Web3 and business development solutions from eWorldfeeders Global Link.">
-  <meta name="keywords" content="eWorldfeeders Global Link, EWF, EWF Marketplace, AI solutions, AgroTech, renewable energy, FinTech automation, digital transformation, business software, Nigeria technology, business solutions, AI Prompt Engineering">
+  <meta name="description" content="eWorldfeeders Global Link delivers practical business automation, AI, digital transformation, AgroTech, renewable energy and technology solutions across Nigeria.">
+  <meta name="keywords" content="eWorldfeeders Global Link, EWF, business automation Nigeria, POS inventory, AI assistant, websites, AgroTech, renewable energy, FinTech automation, digital transformation">
   <meta name="author" content="eWorldfeeders Global Link">
   <meta name="robots" content="index, follow">
-
   <link rel="canonical" href="https://eworldfeedersgloballink.netlify.app/">
-
-  <!-- Open Graph -->
   <meta property="og:title" content="EWF Solution Marketplace | eWorldfeeders Global Link">
-  <meta property="og:description" content="Practical technology, AI, AgroTech, renewable energy, FinTech automation and business solutions.">
+  <meta property="og:description" content="Automate today, grow tomorrow and compete everywhere with practical EWF business and technology solutions">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://eworldfeedersgloballink.netlify.app/">
+  <meta property="og:image" content="https://eworldfeedersgloballink.netlify.app/logo.png">
+  <title>EWF Solution Marketplace | eWorldfeeders Global Link</title>
 
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-  <!-- Google Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- TAILWIND CONFIG -->
   <script>
     tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif']
-          },
-          colors: {
-            ewf: {
-              green: '#00843D',
-              emerald: '#00A651',
-              dark: '#063B2A',
-              forest: '#075E3F',
-              gold: '#D4A017',
-              goldLight: '#F3C64D',
-              navy: '#071C17',
-              cream: '#F8FAF7',
-              soft: '#EEF7F1'
-            }
-          },
-          boxShadow: {
-            'ewf': '0 20px 50px rgba(0,132,61,.08)',
-            'ewf-lg': '0 25px 70px rgba(0,0,0,.12)',
-            'glow': '0 0 35px rgba(0,166,81,.25)'
-          }
+      theme: { extend: {
+        fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+        colors: { ewf: {
+          green:'#00843D', emerald:'#00A651', dark:'#063B2A', forest:'#075E3F',
+          gold:'#D4A017', goldLight:'#F3C64D', navy:'#071C17', cream:'#F8FAF7', soft:'#EEF7F1'
+        }},
+        boxShadow: {
+          ewf:'0 20px 50px rgba(0,132,61,.08)',
+          'ewf-lg':'0 25px 70px rgba(0,0,0,.12)',
+          glow:'0 0 35px rgba(0,166,81,.25)'
         }
-      }
-    }
+      }}
+    };
   </script>
 
-  <!-- CUSTOM STYLES -->
   <style>
-    body {
-      font-family: "Plus Jakarta Sans", sans-serif;
-      background-color: #F8FAF7;
-      color: #063B2A;
-      overflow-x: hidden;
+    :root { color-scheme: light; }
+    html { scroll-padding-top: 90px; }
+    body { font-family:"Plus Jakarta Sans",sans-serif; background:#F8FAF7; color:#063B2A; overflow-x:hidden; }
+    ::selection { background:#00843D; color:#fff; }
+    a,button,input,textarea { -webkit-tap-highlight-color:transparent; }
+    a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible {
+      outline:3px solid rgba(243,198,77,.9); outline-offset:3px;
     }
-
-    ::selection {
-      background: #00843D;
-      color: #FFFFFF;
-    }
-
-    a, button, input {
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    a:focus-visible, button:focus-visible, input:focus-visible {
-      outline: 3px solid rgba(243,198,77,.8);
-      outline-offset: 3px;
-    }
-
     .ewf-gradient {
-      background: 
-        radial-gradient(circle at 85% 15%, rgba(0,166,81,.22), transparent 45%),
-        radial-gradient(circle at 10% 90%, rgba(212,160,23,.15), transparent 45%),
-        linear-gradient(135deg, #071C17 0%, #063B2A 55%, #075E3F 100%);
+      background:radial-gradient(circle at 85% 15%,rgba(0,166,81,.22),transparent 45%),
+      radial-gradient(circle at 10% 90%,rgba(212,160,23,.15),transparent 45%),
+      linear-gradient(135deg,#071C17 0%,#063B2A 55%,#075E3F 100%);
     }
-
     .hero-grid {
-      background-image: 
-        linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
-      background-size: 40px 40px;
+      background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+      background-size:40px 40px;
     }
-
-    .glass-card {
-      background: rgba(255,255,255,.98);
-      backdrop-filter: blur(16px);
-      border: 1px solid rgba(0,132,61,.12);
-    }
-
-    .card-hover {
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .card-hover:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 40px rgba(0,132,61,.12);
-      border-color: rgba(0,132,61,.3);
-    }
-
-    .gold-line {
-      width: 50px;
-      height: 4px;
-      border-radius: 999px;
-      background: #D4A017;
-    }
-
-    .category-active {
-      background: #00843D !important;
-      color: #FFFFFF !important;
-      border-color: #00843D !important;
-      box-shadow: 0 4px 14px rgba(0,132,61,.3);
-    }
-
-    .fade-in {
-      animation: fadeIn .45s ease both;
-    }
-
-    @keyframes fadeIn {
-      from {
-        opacity: 0;
-        transform: translateY(12px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .mobile-menu {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.35s cubic-bezier(0, 1, 0, 1);
-    }
-
-    .mobile-menu.open {
-      max-height: 600px;
-      transition: max-height 0.35s ease-in-out;
+    .glass-card { background:rgba(255,255,255,.98); backdrop-filter:blur(16px); border:1px solid rgba(0,132,61,.12); }
+    .card-hover { transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s,border-color .3s; }
+    .card-hover:hover { transform:translateY(-5px); box-shadow:0 20px 40px rgba(0,132,61,.12); border-color:rgba(0,132,61,.3); }
+    .gold-line { width:50px;height:4px;border-radius:999px;background:#D4A017; }
+    .category-active { background:#00843D!important;color:#fff!important;border-color:#00843D!important;box-shadow:0 4px 14px rgba(0,132,61,.2); }
+    .mobile-menu { max-height:0;overflow:hidden;transition:max-height .35s ease; }
+    .mobile-menu.open { max-height:650px; }
+    .fade-in { animation:fadeIn .35s ease both; }
+    @keyframes fadeIn { from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)} }
+    .chat-panel { transform-origin:bottom right; transition:opacity .2s ease,transform .2s ease,visibility .2s ease; }
+    .chat-panel.closed { opacity:0;transform:translateY(12px) scale(.97);visibility:hidden;pointer-events:none; }
+    .chat-panel.open { opacity:1;transform:translateY(0) scale(1);visibility:visible;pointer-events:auto; }
+    .chat-scroll { scrollbar-width:thin;scrollbar-color:#b7d8c4 transparent; }
+    .chat-bubble { overflow-wrap:anywhere;white-space:pre-wrap; }
+    .chat-bubble a { color:#00843D;text-decoration:underline;font-weight:700; }
+    .chat-message { max-width:88%; }
+    .skip-link { position:absolute;left:-9999px;top:auto; }
+    .skip-link:focus { left:1rem;top:1rem;z-index:100;background:#fff;padding:.75rem;border-radius:.5rem; }
+    @media(prefers-reduced-motion:reduce) {
+      *,*::before,*::after { scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important; }
     }
   </style>
 
-  <!-- STRUCTURED DATA -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "eWorldfeeders Global Link",
-    "alternateName": "EWF",
-    "url": "https://eworldfeedersgloballink.netlify.app/",
-    "email": "eworldfeedersgloballink@gmail.com",
-    "telephone": "+2348062331041",
-    "description": "A West Central African (Nigerian) technology-driven enterprise building and coordinating practical digital, energy, AgroTech and business solutions.",
-    "sameAs": [
-      "https://www.facebook.com/eworldfeedersgloballink"
-    ]
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"eWorldfeeders Global Link",
+    "alternateName":"EWF",
+    "url":"https://eworldfeedersgloballink.netlify.app/",
+    "logo":"https://eworldfeedersgloballink.netlify.app/logo.png",
+    "email":"eworldfeedersgloballink@gmail.com",
+    "telephone":"+2348062331041",
+    "description":"A Nigerian technology-driven enterprise building and coordinating practical digital, energy, AgroTech and business solutions",
+    "sameAs":["https://www.facebook.com/eworldfeedersgloballink"]
   }
   </script>
 </head>
 
 <body class="bg-ewf-cream text-ewf-dark antialiased">
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
 <!-- TOP BAR -->
 <div class="bg-ewf-navy border-b border-ewf-emerald/10 text-white text-xs md:text-sm py-2">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex flex-col md:flex-row items-center justify-between gap-2">
-      <div class="flex items-center gap-2 text-center md:text-left">
-        <span class="bg-ewf-gold text-ewf-navy px-2 py-0.5 rounded-full font-black text-[10px] uppercase tracking-wider">
-          EWF
-        </span>
-        <span class="text-slate-200 font-medium">
-          Connecting Innovation, Creating Value, Empowering People..
-        </span>
-      </div>
-
-      <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-slate-300 font-medium">
-        <a href="https://ewf-edu.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition flex items-center gap-1.5">
-          <i class="fa-solid fa-graduation-cap text-ewf-gold"></i> EWF Academy
-        </a>
-        <span class="hidden md:inline text-slate-600">|</span>
-        <a href="https://ewfpartners.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition flex items-center gap-1.5">
-          <i class="fa-solid fa-seedling text-ewf-gold"></i> Agro Partners
-        </a>
-        <span class="hidden md:inline text-slate-600">|</span>
-        <a href="https://eworldfeedersgloballink.netlify.app/#partner" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition flex items-center gap-1.5">
-          <i class="fa-solid fa-handshake text-ewf-gold"></i> General Partnership
-        </a>
-      </div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-2">
+    <div class="flex items-center gap-2 text-center md:text-left">
+      <span class="bg-ewf-gold text-ewf-navy px-2 py-0.5 rounded-full font-black text-[10px] uppercase tracking-wider">EWF</span>
+      <span class="text-slate-200 font-medium">Connecting Innovation, Creating Value, Empowering People</span>
+    </div>
+    <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-slate-300 font-medium">
+      <a href="https://ewf-edu.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition"><i class="fa-solid fa-graduation-cap text-ewf-gold mr-1"></i>EWF Academy</a>
+      <a href="https://ewfpartners.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition"><i class="fa-solid fa-seedling text-ewf-gold mr-1"></i>Agro Partners</a>
+      <a href="https://eworldfeedersgloballink.netlify.app/#partner" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition"><i class="fa-solid fa-handshake text-ewf-gold mr-1"></i>General Partnership</a>
     </div>
   </div>
 </div>
@@ -210,124 +119,83 @@
 <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="h-20 flex items-center justify-between">
-
-      <!-- BRAND -->
-      <a href="https://eworldfeedersgloballink.netlify.app/" class="flex items-center gap-3.5 group">
+      <a href="https://eworldfeedersgloballink.netlify.app/" class="flex items-center gap-3.5 group" aria-label="eWorldfeeders Global Link home">
         <div class="w-11 h-11 rounded-xl overflow-hidden flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
-  <img 
-    src="logo.png" 
-    alt="eWorldfeeders Global Link logo"
-    class="w-full h-full object-contain">
+          <img src="logo.png" alt="eWorldfeeders Global Link logo" class="w-full h-full object-contain" width="44" height="44">
         </div>
         <div>
-          <div class="font-extrabold text-xl text-ewf-navy leading-none tracking-tight">
-            eWorldfeeders
-          </div>
-          <div class="text-[10px] font-bold text-ewf-green uppercase tracking-[0.2em] mt-1">
-            Global Link
-          </div>
+          <div class="font-extrabold text-xl text-ewf-navy leading-none tracking-tight">eWorldfeeders</div>
+          <div class="text-[10px] font-bold text-ewf-green uppercase tracking-[0.2em] mt-1">Global Link</div>
         </div>
       </a>
 
-      <!-- DESKTOP NAV -->
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700" aria-label="Main navigation">
         <a href="#marketplace" class="hover:text-ewf-green transition-colors">Marketplace</a>
         <a href="#solutions" class="hover:text-ewf-green transition-colors">Solutions</a>
+        <a href="#business-growth" class="hover:text-ewf-green transition-colors">Business Growth</a>
         <a href="#how-it-works" class="hover:text-ewf-green transition-colors">How It Works</a>
         <a href="#about" class="hover:text-ewf-green transition-colors">About EWF</a>
         <a href="https://ewfpartners.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-green transition-colors">Agro Partners</a>
         <a href="#contact" class="hover:text-ewf-green transition-colors">Contact</a>
       </nav>
 
-      <!-- DESKTOP CTA -->
-      <a href="https://wa.me/2348062331041?text=Hello%20eWorldfeeders%20Global%20Link%2C%20I%20need%20help%20finding%20a%20solution%20for%20my%20business%20or%20project." 
-         target="_blank" rel="noopener noreferrer" 
-         class="hidden sm:inline-flex bg-ewf-green hover:bg-ewf-forest text-white font-bold text-sm px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition-all items-center gap-2">
-        <i class="fa-brands fa-whatsapp text-lg"></i>
-        Talk to EWF
+      <a href="https://wa.me/2348062331041?text=Hello%20eWorldfeeders%20Global%20Link%2C%20I%20need%20help%20finding%20a%20solution%20for%20my%20business%20or%20project."
+         target="_blank" rel="noopener noreferrer"
+         class="hidden sm:inline-flex bg-ewf-green hover:bg-ewf-forest text-white font-bold text-sm px-5 py-2.5 rounded-xl shadow-md transition-all items-center gap-2">
+        <i class="fa-brands fa-whatsapp text-lg"></i>Talk to EWF
       </a>
 
-      <!-- MOBILE MENU BUTTON -->
-      <button id="menuButton" type="button" aria-label="Open navigation menu" aria-expanded="false" 
-              class="lg:hidden w-11 h-11 rounded-xl bg-ewf-soft text-ewf-green hover:bg-ewf-green/10 flex items-center justify-center transition">
-        <i id="menuIcon" class="fa-solid fa-bars text-xl"></i>
+      <button id="menuButton" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu"
+        class="lg:hidden w-11 h-11 rounded-xl bg-ewf-soft text-ewf-green hover:bg-ewf-green/10 flex items-center justify-center transition">
+        <i id="menuIcon" class="fa-solid fa-bars text-xl" aria-hidden="true"></i>
       </button>
     </div>
 
-    <!-- MOBILE MENU -->
     <div id="mobileMenu" class="mobile-menu lg:hidden">
-      <nav class="pb-6 pt-2 space-y-1">
-        <a href="#marketplace" class="mobile-link block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold transition">Marketplace</a>
-        <a href="#solutions" class="mobile-link block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold transition">Solutions</a>
-        <a href="#how-it-works" class="mobile-link block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold transition">How It Works</a>
-        <a href="#about" class="mobile-link block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold transition">About EWF</a>
-        <a href="https://ewfpartners.netlify.app/" target="_blank" rel="noopener noreferrer" class="block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold transition">Agro Partners</a>
-        <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold transition">Contact</a>
-        <a href="https://wa.me/2348062331041?text=Hello%20eWorldfeeders%20Global%20Link%2C%20I%20need%20help%20finding%20a%20solution." 
-           target="_blank" rel="noopener noreferrer" 
-           class="mt-3 flex items-center justify-center gap-2 bg-ewf-green text-white font-bold px-5 py-3.5 rounded-xl shadow-md">
-          <i class="fa-brands fa-whatsapp text-lg"></i>
-          Talk to EWF
+      <nav class="pb-6 pt-2 space-y-1" aria-label="Mobile navigation">
+        <a href="#marketplace" class="mobile-link block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold">Marketplace</a>
+        <a href="#solutions" class="mobile-link block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold">Solutions</a>
+        <a href="#business-growth" class="mobile-link block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold">Business Growth</a>
+        <a href="#how-it-works" class="mobile-link block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold">How It Works</a>
+        <a href="#about" class="mobile-link block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold">About EWF</a>
+        <a href="https://ewfpartners.netlify.app/" target="_blank" rel="noopener noreferrer" class="block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold">Agro Partners</a>
+        <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl hover:bg-ewf-soft text-slate-800 font-semibold">Contact</a>
+        <a href="https://wa.me/2348062331041?text=Hello%20eWorldfeeders%20Global%20Link%2C%20I%20need%20help%20finding%20a%20solution."
+          target="_blank" rel="noopener noreferrer" class="mt-3 flex items-center justify-center gap-2 bg-ewf-green text-white font-bold px-5 py-3.5 rounded-xl shadow-md">
+          <i class="fa-brands fa-whatsapp text-lg"></i>Talk to EWF
         </a>
       </nav>
     </div>
   </div>
 </header>
 
+<main id="main-content">
 <!-- HERO -->
 <section class="bg-gradient-to-br from-ewf-navy via-ewf-dark to-ewf-forest hero-grid text-white relative overflow-hidden">
   <div class="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-ewf-emerald/20 blur-3xl pointer-events-none"></div>
   <div class="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-ewf-gold/15 blur-3xl pointer-events-none"></div>
-
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-28 relative z-10">
-    <div class="max-w-4xl mx-auto text-center">
-
+    <div class="max-w-5xl mx-auto text-center">
       <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black/40 backdrop-blur-md border border-ewf-gold/40 text-ewf-goldLight font-bold text-xs uppercase tracking-wider mb-8 shadow-md">
-        <i class="fa-solid fa-lightbulb text-ewf-gold"></i>
-        EWF Solution Marketplace
+        <i class="fa-solid fa-lightbulb text-ewf-gold"></i>EWF Solution Marketplace
       </div>
-
-      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.2] mb-6 tracking-tight text-white">
-        Practical Solutions for <span class="text-transparent bg-clip-text bg-gradient-to-r from-ewf-goldLight via-amber-300 to-amber-100">Real-World Problems</span>
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.15] mb-6 tracking-tight text-white">
+        Automate Today, <span class="text-transparent bg-clip-text bg-gradient-to-r from-ewf-goldLight via-amber-300 to-amber-100">Grow Tomorrow</span> and Compete Everywhere
       </h1>
-
-      <p class="text-base sm:text-lg md:text-xl text-emerald-100 leading-relaxed max-w-3xl mx-auto mb-10 font-normal">
-        Explore technology, AI, AgroTech, renewable energy, FinTech automation, digital transformation and other practical solutions coordinated by 
-        <strong class="text-ewf-goldLight font-semibold">eWorldfeeders Global Link.</strong>
+      <p class="text-base sm:text-lg md:text-xl text-emerald-100 leading-relaxed max-w-3xl mx-auto mb-10">
+        Practical business automation, AI, digital platforms, AgroTech and renewable energy solutions that help people and organisations solve real problems
       </p>
-
       <div class="flex flex-col sm:flex-row flex-wrap justify-center gap-4">
-        <a href="#marketplace" class="bg-ewf-gold hover:bg-ewf-goldLight text-ewf-navy font-extrabold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
-          <i class="fa-solid fa-store"></i> Explore Marketplace
-        </a>
-        <a href="#contact" class="bg-ewf-green hover:bg-ewf-forest text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
-          <i class="fa-solid fa-comments"></i> Tell Us Your Problem
-        </a>
-        <a href="https://ewfpartners.netlify.app/" target="_blank" rel="noopener noreferrer" class="border border-white/30 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-xl backdrop-blur-md transition-all flex items-center justify-center gap-2">
-          <i class="fa-solid fa-seedling text-ewf-gold"></i> Agro Partners
-        </a>
+        <a href="#marketplace" class="bg-ewf-gold hover:bg-ewf-goldLight text-ewf-navy font-extrabold px-8 py-4 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2"><i class="fa-solid fa-store"></i>Explore Solutions</a>
+        <a href="#business-growth" class="bg-ewf-green hover:bg-ewf-forest text-white font-bold px-8 py-4 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2"><i class="fa-solid fa-chart-line"></i>Grow Your Business</a>
+        <a href="https://ewfpartners.netlify.app/" target="_blank" rel="noopener noreferrer" class="border border-white/30 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-xl backdrop-blur-md transition-all flex items-center justify-center gap-2"><i class="fa-solid fa-seedling text-ewf-gold"></i>Agro Partners</a>
       </div>
-
-      <!-- HERO TRUST POINTS -->
       <div class="mt-12 md:mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
-        <div class="bg-black/30 border border-white/15 backdrop-blur-md rounded-2xl p-4 text-center hover:border-ewf-gold/50 transition">
-          <i class="fa-solid fa-code text-ewf-gold text-2xl mb-2"></i>
-          <p class="text-xs font-bold text-white">Digital Solutions</p>
-        </div>
-        <div class="bg-black/30 border border-white/15 backdrop-blur-md rounded-2xl p-4 text-center hover:border-ewf-gold/50 transition">
-          <i class="fa-solid fa-robot text-ewf-gold text-2xl mb-2"></i>
-          <p class="text-xs font-bold text-white">AI & Automation</p>
-        </div>
-        <div class="bg-black/30 border border-white/15 backdrop-blur-md rounded-2xl p-4 text-center hover:border-ewf-gold/50 transition">
-          <i class="fa-solid fa-seedling text-ewf-gold text-2xl mb-2"></i>
-          <p class="text-xs font-bold text-white">AgroTech</p>
-        </div>
-        <div class="bg-black/30 border border-white/15 backdrop-blur-md rounded-2xl p-4 text-center hover:border-ewf-gold/50 transition">
-          <i class="fa-solid fa-solar-panel text-ewf-gold text-2xl mb-2"></i>
-          <p class="text-xs font-bold text-white">Clean Energy</p>
-        </div>
+        <div class="bg-black/30 border border-white/15 backdrop-blur-md rounded-2xl p-4 text-center"><i class="fa-solid fa-code text-ewf-gold text-2xl mb-2"></i><p class="text-xs font-bold text-white">Digital Solutions</p></div>
+        <div class="bg-black/30 border border-white/15 backdrop-blur-md rounded-2xl p-4 text-center"><i class="fa-solid fa-robot text-ewf-gold text-2xl mb-2"></i><p class="text-xs font-bold text-white">AI & Automation</p></div>
+        <div class="bg-black/30 border border-white/15 backdrop-blur-md rounded-2xl p-4 text-center"><i class="fa-solid fa-seedling text-ewf-gold text-2xl mb-2"></i><p class="text-xs font-bold text-white">AgroTech</p></div>
+        <div class="bg-black/30 border border-white/15 backdrop-blur-md rounded-2xl p-4 text-center"><i class="fa-solid fa-solar-panel text-ewf-gold text-2xl mb-2"></i><p class="text-xs font-bold text-white">Clean Energy</p></div>
       </div>
-
     </div>
   </div>
 </section>
@@ -335,544 +203,231 @@
 <!-- STATS BAR -->
 <section class="bg-white border-b border-slate-200/80 shadow-sm py-8">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-x-0 md:divide-x divide-slate-100">
-      <div class="p-2">
-        <div id="solutionCount" class="text-3xl lg:text-4xl font-extrabold text-ewf-green tracking-tight">0</div>
-        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Solution Options</p>
-      </div>
-      <div class="p-2">
-        <div class="text-3xl lg:text-4xl font-extrabold text-ewf-green tracking-tight">7+</div>
-        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Strategic Areas</p>
-      </div>
-      <div class="p-2">
-        <div class="text-3xl lg:text-4xl font-extrabold text-ewf-green tracking-tight">Project</div>
-        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Based Delivery</p>
-      </div>
-      <div class="p-2">
-        <div class="text-3xl lg:text-4xl font-extrabold text-ewf-green tracking-tight">WhatsApp</div>
-        <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Direct Consultation</p>
-      </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <div class="p-2"><div id="solutionCount" class="text-3xl lg:text-4xl font-extrabold text-ewf-green">0</div><p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Solution Options</p></div>
+      <div class="p-2"><div class="text-3xl lg:text-4xl font-extrabold text-ewf-green">8</div><p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Strategic Areas</p></div>
+      <div class="p-2"><div class="text-3xl lg:text-4xl font-extrabold text-ewf-green">Project</div><p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Based Delivery</p></div>
+      <div class="p-2"><div class="text-3xl lg:text-4xl font-extrabold text-ewf-green">Human-Led</div><p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Commercial Support</p></div>
     </div>
   </div>
 </section>
 
 <!-- ABOUT -->
-<section id="about" class="py-24 bg-ewf-cream">
+<section id="about" class="py-20 md:py-24 bg-ewf-cream">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid lg:grid-cols-2 gap-16 items-center">
-
       <div>
-        <span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">
-          About EWF
-        </span>
-
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-ewf-navy mt-4 mb-4 leading-tight">
-          Connecting Innovation-<br>Creating Value & Empowering People.
-        </h2>
-
+        <span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">About EWF</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-ewf-navy mt-4 mb-4 leading-tight">Connecting Innovation, Creating Value and Empowering People</h2>
         <div class="gold-line mb-6"></div>
-
-        <p class="text-slate-700 leading-relaxed mb-4 text-base">
-          <strong class="text-ewf-navy font-bold">eWorldfeeders Global Link</strong> is a West Central African (Nigerian) innovative &technology-driven enterprise building and coordinating practical solutions across technology, agriculture, renewable energy, business transformation and human development.
-        </p>
-
-        <p class="text-slate-700 leading-relaxed mb-4 text-base">
-          Our marketplace brings together solution areas, technical capabilities and strategic partnerships so individuals, businesses, organizations and communities can move from a real-world problem toward a practical solution.
-        </p>
-
-        <p class="text-slate-700 leading-relaxed mb-6 text-base">
-          For specialized ICT implementation, EWF collaborates with <strong class="text-ewf-green font-bold">eMicro Multipurpose ICT Firm (EMIF)</strong>.
-        </p>
-
-        <div class="inline-flex items-center gap-3.5 bg-white border border-ewf-green/20 px-6 py-4 rounded-2xl shadow-sm">
-          <div class="w-10 h-10 rounded-xl bg-amber-100 flex items-center justify-center text-ewf-gold shrink-0">
-            <i class="fa-solid fa-heart text-lg"></i>
-          </div>
-          <span class="font-extrabold text-ewf-navy text-sm md:text-base">
-            Living For Humanity Is Our Number One
-          </span>
-        </div>
+        <p class="text-slate-700 leading-relaxed mb-4"> <strong class="text-ewf-navy">eWorldfeeders Global Link</strong> is a Nigerian innovative and technology-driven enterprise building and coordinating practical solutions across technology, agriculture, renewable energy, business transformation and human development.</p>
+        <p class="text-slate-700 leading-relaxed mb-4">Our ecosystem brings together solution areas, technical capabilities, knowledge and strategic partnerships so individuals, businesses, organisations and communities can move from real-world challenges towards practical solutions.</p>
+        <p class="text-slate-700 leading-relaxed mb-6">For specialised ICT implementation, EWF collaborates with <strong class="text-ewf-green">eMicro Multipurpose ICT Firm (EMIF)</strong>.</p>
+        <div class="inline-flex items-center gap-3.5 bg-white border border-ewf-green/20 px-6 py-4 rounded-2xl shadow-sm"><div class="w-10 h-10 rounded-xl bg-amber-100 flex items-center justify-center text-ewf-gold"><i class="fa-solid fa-heart text-lg"></i></div><span class="font-extrabold text-ewf-navy text-sm md:text-base">Living For Humanity Is Our Number One</span></div>
       </div>
-
-      <!-- VISION / MISSION -->
       <div class="grid sm:grid-cols-2 gap-6">
-        <div class="glass-card rounded-2xl p-7 card-hover">
-          <div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl font-bold">
-            <i class="fa-solid fa-eye"></i>
-          </div>
-          <h3 class="font-extrabold text-xl text-ewf-navy mb-2">Our Vision</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            To contribute to a thriving, zero-hunger world powered by precision agriculture, clean energy and universal technical literacy.
-          </p>
-        </div>
-
-        <div class="glass-card rounded-2xl p-7 card-hover">
-          <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-5 text-xl font-bold">
-            <i class="fa-solid fa-bullseye"></i>
-          </div>
-          <h3 class="font-extrabold text-xl text-ewf-navy mb-2">Our Mission</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            To develop practical technology and AgroTech solutions, build technical capacity and create collaborative frameworks that support sustainable development.
-          </p>
-        </div>
-
-        <div class="sm:col-span-2 bg-ewf-navy rounded-2xl p-8 text-white shadow-xl relative overflow-hidden">
-          <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-ewf-green/20 rounded-full blur-2xl"></div>
-          <div class="flex flex-col sm:flex-row gap-5 relative z-10">
-            <div class="w-12 h-12 rounded-xl bg-ewf-green flex-shrink-0 flex items-center justify-center text-white text-xl">
-              <i class="fa-solid fa-people-group"></i>
-            </div>
-            <div>
-              <h3 class="font-extrabold text-lg text-white mb-2">Our Approach</h3>
-              <p class="text-sm text-slate-300 leading-relaxed">
-                We coordinate people, technology, knowledge and strategic partnerships around real problems. The objective is not simply to sell technology, but to create solutions that can be useful, sustainable and scalable.
-              </p>
-            </div>
-          </div>
+        <div class="glass-card rounded-2xl p-7 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl"><i class="fa-solid fa-eye"></i></div><h3 class="font-extrabold text-xl text-ewf-navy mb-2">Our Vision</h3><p class="text-sm text-slate-600 leading-relaxed">To contribute to a thriving, zero-hunger world powered by precision agriculture, clean energy and universal technical literacy.</p></div>
+        <div class="glass-card rounded-2xl p-7 card-hover"><div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-5 text-xl"><i class="fa-solid fa-bullseye"></i></div><h3 class="font-extrabold text-xl text-ewf-navy mb-2">Our Mission</h3><p class="text-sm text-slate-600 leading-relaxed">To develop practical technology and AgroTech solutions, build technical capacity and create collaborative frameworks that support sustainable development.</p></div>
+        <div class="sm:col-span-2 bg-ewf-navy rounded-2xl p-8 text-white shadow-xl">
+          <div class="flex flex-col sm:flex-row gap-5"><div class="w-12 h-12 rounded-xl bg-ewf-green flex-shrink-0 flex items-center justify-center text-white text-xl"><i class="fa-solid fa-people-group"></i></div><div><h3 class="font-extrabold text-lg text-white mb-2">Our Approach</h3><p class="text-sm text-slate-300 leading-relaxed">We coordinate people, technology, knowledge and strategic partnerships around real problems. Our objective is not simply to sell technology, but to create useful, sustainable and scalable solutions.</p></div></div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
 
+<!-- BUSINESS AUTOMATION FEATURE -->
+<section id="business-growth" class="py-20 md:py-24 bg-white border-y border-slate-200/80">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto text-center mb-14">
+      <span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">EWF Business Automation</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4">Make Your Business Work Smarter</h2>
+      <p class="text-slate-600 mt-4 leading-relaxed">We help businesses attract customers, organise operations, automate repetitive tasks and build stronger customer relationships through practical technology</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <article class="glass-card rounded-2xl p-6 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-users"></i></div><h3 class="font-extrabold text-lg text-ewf-navy mb-2">Attract</h3><p class="text-sm text-slate-600 leading-relaxed">Business websites, digital visibility, lead capture and customer enquiry channels.</p></article>
+      <article class="glass-card rounded-2xl p-6 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-gears"></i></div><h3 class="font-extrabold text-lg text-ewf-navy mb-2">Automate</h3><p class="text-sm text-slate-600 leading-relaxed">POS, inventory, sales records, expense tracking, reporting and workflow automation.</p></article>
+      <article class="glass-card rounded-2xl p-6 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-chart-line"></i></div><h3 class="font-extrabold text-lg text-ewf-navy mb-2">Grow</h3><p class="text-sm text-slate-600 leading-relaxed">Business insights, digital marketing support, process improvement and better decisions.</p></article>
+      <article class="glass-card rounded-2xl p-6 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-heart"></i></div><h3 class="font-extrabold text-lg text-ewf-navy mb-2">Retain</h3><p class="text-sm text-slate-600 leading-relaxed">Customer databases, follow-up campaigns, comeback programmes and repeat-business support.</p></article>
+    </div>
+    <div class="mt-10 rounded-3xl ewf-gradient text-white p-8 md:p-10 flex flex-col lg:flex-row items-center justify-between gap-7">
+      <div class="max-w-2xl"><p class="text-ewf-goldLight text-xs font-extrabold uppercase tracking-widest mb-3">Free preliminary assessment</p><h3 class="text-2xl md:text-3xl font-extrabold mb-3">Find Out What Your Business Can Automate</h3><p class="text-slate-200 text-sm md:text-base leading-relaxed">Tell us how you currently manage sales, stock, customers and daily operations. EWF will help identify practical areas for improvement. Assessment is free; implementation is subject to a separate proposal.</p></div>
+      <a href="https://wa.me/2348062331041?text=Hello%20EWF%2C%20I%20would%20like%20to%20request%20a%20free%20preliminary%20Business%20Automation%20Assessment." target="_blank" rel="noopener noreferrer" class="shrink-0 bg-ewf-gold hover:bg-ewf-goldLight text-ewf-navy font-extrabold px-7 py-4 rounded-xl flex items-center gap-2"><i class="fa-brands fa-whatsapp text-lg"></i>Request Assessment</a>
     </div>
   </div>
 </section>
 
 <!-- SOLUTION AREAS -->
-<section id="solutions" class="py-24 bg-white border-t border-slate-200/80">
+<section id="solutions" class="py-20 md:py-24 bg-ewf-cream border-t border-slate-200/80">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center max-w-3xl mx-auto mb-16">
-      <span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">
-        What EWF Works On
-      </span>
-      <h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4">
-        Strategic Solution Areas
-      </h2>
-      <p class="text-slate-600 mt-4 leading-relaxed">
-        Explore the major areas where EWF develops, coordinates or facilitates practical solutions and partnerships.
-      </p>
+    <div class="text-center max-w-3xl mx-auto mb-14">
+      <span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">What EWF Works On</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4">Strategic Solution Areas</h2>
+      <p class="text-slate-600 mt-4 leading-relaxed">Explore the major areas where EWF develops, coordinates or facilitates practical solutions and partnerships</p>
     </div>
-
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-      <div class="glass-card rounded-2xl p-6 card-hover">
-        <div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl">
-          <i class="fa-solid fa-code"></i>
-        </div>
-        <h3 class="font-extrabold text-lg text-ewf-navy mb-2">Technology & Software</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Websites, business software, databases, digital systems, automation and ICT solutions.
-        </p>
-      </div>
-
-      <div class="glass-card rounded-2xl p-6 card-hover">
-        <div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl">
-          <i class="fa-solid fa-robot"></i>
-        </div>
-        <h3 class="font-extrabold text-lg text-ewf-navy mb-2">AI & Automation</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Prompt engineering, AI training, workflow automation and practical AI adoption.
-        </p>
-      </div>
-
-      <div class="glass-card rounded-2xl p-6 card-hover">
-        <div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl">
-          <i class="fa-solid fa-seedling"></i>
-        </div>
-        <h3 class="font-extrabold text-lg text-ewf-navy mb-2">AgroTech</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Farm digitization, smart agriculture, market linkages and agricultural development partnerships.
-        </p>
-      </div>
-
-      <div class="glass-card rounded-2xl p-6 card-hover">
-        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-5 text-xl">
-          <i class="fa-solid fa-solar-panel"></i>
-        </div>
-        <h3 class="font-extrabold text-lg text-ewf-navy mb-2">Renewable Energy</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Solar assessment, system design, clean-energy projects and implementation partnerships.
-        </p>
-      </div>
-
-      <div class="glass-card rounded-2xl p-6 card-hover">
-        <div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl">
-          <i class="fa-solid fa-coins"></i>
-        </div>
-        <h3 class="font-extrabold text-lg text-ewf-navy mb-2">FinTech Automation</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Digital tools for cooperative, organizational financial records, savings, loans, shares and reporting.
-        </p>
-      </div>
-
-      <div class="glass-card rounded-2xl p-6 card-hover">
-        <div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl">
-          <i class="fa-solid fa-chart-line"></i>
-        </div>
-        <h3 class="font-extrabold text-lg text-ewf-navy mb-2">Business Transformation</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Digital presence, branding, process improvement and business automation.
-        </p>
-      </div>
-
-      <div class="glass-card rounded-2xl p-6 card-hover">
-        <div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl">
-          <i class="fa-solid fa-link"></i>
-        </div>
-        <h3 class="font-extrabold text-lg text-ewf-navy mb-2">Web3 & Digital Assets</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Exploration of digital asset, Web3 and technology-enabled ecosystem opportunities.
-        </p>
-      </div>
-
-      <div class="glass-card rounded-2xl p-6 card-hover">
-        <div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl">
-          <i class="fa-solid fa-graduation-cap"></i>
-        </div>
-        <h3 class="font-extrabold text-lg text-ewf-navy mb-2">Human Development</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Practical digital education, AI Prompt Engineering training, technical literacy and opportunity.
-        </p>
-      </div>
+      <article class="glass-card rounded-2xl p-6 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl"><i class="fa-solid fa-code"></i></div><h3 class="font-extrabold text-lg text-ewf-navy mb-2">Technology & Software</h3><p class="text-sm text-slate-600 leading-relaxed">Websites, business software, databases, digital systems, automation and ICT solutions.</p></article>
+      <article class="glass-card rounded-2xl p-6 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl"><i class="fa-solid fa-robot"></i></div><h3 class="font-extrabold text-lg text-ewf-navy mb-2">AI & Automation</h3><p class="text-sm text-slate-600 leading-relaxed">Prompt engineering, AI training, workflow automation and practical AI adoption.</p></article>
+      <article class="glass-card rounded-2xl p-6 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl"><i class="fa-solid fa-seedling"></i></div><h3 class="font-extrabold text-lg text-ewf-navy mb-2">AgroTech</h3><p class="text-sm text-slate-600 leading-relaxed">Farm digitisation, smart agriculture, market linkages and agricultural development partnerships.</p></article>
+      <article class="glass-card rounded-2xl p-6 card-hover"><div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-5 text-xl"><i class="fa-solid fa-solar-panel"></i></div><h3 class="font-extrabold text-lg text-ewf-navy mb-2">Renewable Energy</h3><p class="text-sm text-slate-600 leading-relaxed">Solar assessment, system design, clean-energy projects and implementation partnerships.</p></article>
+      <article class="glass-card rounded-2xl p-6 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl"><i class="fa-solid fa-coins"></i></div><h3 class="font-extrabold text-lg text-ewf-navy mb-2">FinTech Automation</h3><p class="text-sm text-slate-600 leading-relaxed">Digital tools for cooperative and organisational financial records, savings, loans, shares and reporting.</p></article>
+      <article class="glass-card rounded-2xl p-6 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl"><i class="fa-solid fa-chart-line"></i></div><h3 class="font-extrabold text-lg text-ewf-navy mb-2">Business Transformation</h3><p class="text-sm text-slate-600 leading-relaxed">Digital presence, branding, process improvement, customer management and business automation.</p></article>
+      <article class="glass-card rounded-2xl p-6 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl"><i class="fa-solid fa-link"></i></div><h3 class="font-extrabold text-lg text-ewf-navy mb-2">Web3 & Digital Assets</h3><p class="text-sm text-slate-600 leading-relaxed">Exploration of digital asset, Web3 and technology-enabled ecosystem opportunities.</p></article>
+      <article class="glass-card rounded-2xl p-6 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5 text-xl"><i class="fa-solid fa-graduation-cap"></i></div><h3 class="font-extrabold text-lg text-ewf-navy mb-2">Human Development</h3><p class="text-sm text-slate-600 leading-relaxed">Practical digital education, AI Prompt Engineering training, technical literacy and opportunity.</p></article>
     </div>
   </div>
 </section>
 
 <!-- MARKETPLACE -->
-<section id="marketplace" class="py-24 bg-ewf-cream border-t border-slate-200/60">
+<section id="marketplace" class="py-20 md:py-24 bg-white border-t border-slate-200/80">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-    <!-- HEADER -->
     <div class="text-center max-w-3xl mx-auto mb-12">
-      <span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">
-        EWF Solution Marketplace
-      </span>
-      <h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4">
-        Find the Right Solution for Your Next Project
-      </h2>
-      <p class="text-slate-600 mt-4 leading-relaxed">
-        Search our solution areas or tell us what you are trying to achieve. EWF can help identify the appropriate service, technical requirement or collaboration pathway.
-      </p>
+      <span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">EWF Solution Marketplace</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4">Find the Right Solution for Your Next Project</h2>
+      <p class="text-slate-600 mt-4 leading-relaxed">Search our solution areas or tell us what you are trying to achieve. EWF can help identify the appropriate service, technical requirement or collaboration pathway.</p>
     </div>
-
-    <!-- SEARCH INPUT -->
-    <div class="max-w-2xl mx-auto mb-8">
-      <div class="relative shadow-sm rounded-2xl">
-        <i class="fa-solid fa-magnifying-glass absolute left-5 top-1/2 -translate-y-1/2 text-ewf-green text-lg"></i>
-        <input id="searchInput" type="search" 
-               placeholder="Search solutions, e.g. POS, AI, solar, website..." 
-               aria-label="Search EWF solutions" 
-               class="w-full bg-white text-slate-800 placeholder:text-slate-400 border border-slate-200 rounded-2xl pl-13 pr-5 py-4 outline-none focus:ring-4 focus:ring-ewf-green/15 focus:border-ewf-green transition-all shadow-sm text-base">
-      </div>
+    <div class="max-w-2xl mx-auto mb-8 relative">
+      <i class="fa-solid fa-magnifying-glass absolute left-5 top-1/2 -translate-y-1/2 text-ewf-green text-lg"></i>
+      <input id="searchInput" type="search" placeholder="Search solutions, e.g. POS, AI, solar, website..." aria-label="Search EWF solutions" class="w-full bg-white text-slate-800 placeholder:text-slate-400 border border-slate-200 rounded-2xl pl-14 pr-5 py-4 focus:ring-4 focus:ring-ewf-green/15 focus:border-ewf-green transition-all shadow-sm">
     </div>
-
-    <!-- CATEGORY FILTERS -->
     <div id="category-filters" class="flex flex-wrap justify-center gap-2 mb-10">
-      <button data-category="all" class="cat-btn category-active px-5 py-2.5 rounded-xl font-bold text-sm border transition">
-        All Solutions
-      </button>
-      <button data-category="technology" class="cat-btn bg-white text-slate-700 hover:text-ewf-green border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm transition">
-        Technology
-      </button>
-      <button data-category="ai" class="cat-btn bg-white text-slate-700 hover:text-ewf-green border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm transition">
-        AI
-      </button>
-      <button data-category="agriculture" class="cat-btn bg-white text-slate-700 hover:text-ewf-green border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm transition">
-        AgroTech
-      </button>
-      <button data-category="energy" class="cat-btn bg-white text-slate-700 hover:text-ewf-green border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm transition">
-        Energy
-      </button>
-      <button data-category="fintech" class="cat-btn bg-white text-slate-700 hover:text-ewf-green border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm transition">
-        FinTech
-      </button>
-      <button data-category="business" class="cat-btn bg-white text-slate-700 hover:text-ewf-green border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm transition">
-        Business
-      </button>
-      <button data-category="web3" class="cat-btn bg-white text-slate-700 hover:text-ewf-green border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm transition">
-        Web3
-      </button>
-      <button data-category="development" class="cat-btn bg-white text-slate-700 hover:text-ewf-green border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm transition">
-        Training
-      </button>
+      <button data-category="all" class="cat-btn category-active px-5 py-2.5 rounded-xl font-bold text-sm border transition">All Solutions</button>
+      <button data-category="technology" class="cat-btn bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm">Technology</button>
+      <button data-category="ai" class="cat-btn bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm">AI</button>
+      <button data-category="agriculture" class="cat-btn bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm">AgroTech</button>
+      <button data-category="energy" class="cat-btn bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm">Energy</button>
+      <button data-category="fintech" class="cat-btn bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm">FinTech</button>
+      <button data-category="business" class="cat-btn bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm">Business</button>
+      <button data-category="web3" class="cat-btn bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm">Web3</button>
+      <button data-category="development" class="cat-btn bg-white text-slate-700 border border-slate-200 px-5 py-2.5 rounded-xl font-bold text-sm">Training</button>
     </div>
-
-    <!-- RESULTS INFO -->
     <div class="flex flex-col sm:flex-row justify-between items-center gap-3 mb-6">
-      <p id="resultsText" class="text-sm text-slate-600 font-semibold">
-        Showing all solutions
-      </p>
-      <button id="clearSearch" class="hidden text-sm font-bold text-ewf-green hover:text-ewf-forest underline transition">
-        Clear Search
-      </button>
+      <p id="resultsText" class="text-sm text-slate-600 font-semibold" aria-live="polite">Showing all solutions</p>
+      <button id="clearSearch" type="button" class="hidden text-sm font-bold text-ewf-green hover:text-ewf-forest underline">Clear Search</button>
     </div>
-
-    <!-- PRODUCT GRID -->
-    <div id="product-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
-
-    <!-- EMPTY STATE -->
+    <div id="product-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
     <div id="emptyState" class="hidden bg-white rounded-3xl border border-slate-200 p-12 text-center shadow-sm">
-      <div class="w-16 h-16 rounded-full bg-ewf-soft text-ewf-green flex items-center justify-center mx-auto mb-5 text-2xl">
-        <i class="fa-solid fa-magnifying-glass"></i>
-      </div>
-      <h3 class="font-extrabold text-xl text-ewf-navy mb-2">We couldn't find that solution.</h3>
-      <p class="text-slate-600 max-w-md mx-auto mb-8">
-        Tell EWF what you need and we can explore the appropriate solution with you.
-      </p>
-      <a href="https://wa.me/2348062331041?text=Hello%20EWF%2C%20I%20could%20not%20find%20the%20solution%20I%20need%20in%20the%20marketplace.%20I%20would%20like%20to%20discuss%20my%20requirement." 
-         target="_blank" rel="noopener noreferrer" 
-         class="inline-flex items-center gap-2 bg-ewf-green hover:bg-ewf-forest text-white font-bold px-7 py-3.5 rounded-xl shadow-md transition">
-        <i class="fa-brands fa-whatsapp text-lg"></i>
-        Discuss My Requirement
-      </a>
+      <div class="w-16 h-16 rounded-full bg-ewf-soft text-ewf-green flex items-center justify-center mx-auto mb-5 text-2xl"><i class="fa-solid fa-magnifying-glass"></i></div>
+      <h3 class="font-extrabold text-xl text-ewf-navy mb-2">We couldn't find that solution</h3>
+      <p class="text-slate-600 max-w-md mx-auto mb-8">Tell EWF what you need and we can explore the appropriate solution with you</p>
+      <a href="https://wa.me/2348062331041?text=Hello%20EWF%2C%20I%20could%20not%20find%20the%20solution%20I%20need%20in%20the%20marketplace.%20I%20would%20like%20to%20discuss%20my%20requirement." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-ewf-green hover:bg-ewf-forest text-white font-bold px-7 py-3.5 rounded-xl"><i class="fa-brands fa-whatsapp text-lg"></i>Discuss My Requirement</a>
     </div>
+  </div>
+</section>
 
+<!-- BUSINESS PACKAGES -->
+<section id="packages" class="py-20 bg-ewf-cream border-t border-slate-200/60">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">Business Solutions</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4">A Practical Starting Point for Every Business</h2>
+      <p class="text-slate-600 mt-4">Solutions are scoped around your business size, goals, workflow and technical requirements. Final pricing and deliverables are confirmed directly by the EWF team.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <article class="glass-card rounded-2xl p-7 card-hover"><p class="text-xs uppercase tracking-widest font-extrabold text-ewf-green mb-3">01 · Start</p><h3 class="text-xl font-extrabold text-ewf-navy mb-3">Business Starter</h3><p class="text-sm text-slate-600 mb-5">Build a credible digital foundation and make it easier for customers to find and contact your business.</p><ul class="space-y-3 text-sm text-slate-700 mb-7"><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Business landing page or profile</li><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Digital enquiry pathway</li><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Basic customer information setup</li></ul><a href="https://wa.me/2348062331041?text=Hello%20EWF%2C%20please%20help%20me%20understand%20the%20Business%20Starter%20package%20and%20its%20pricing." target="_blank" rel="noopener noreferrer" class="block text-center bg-ewf-soft text-ewf-green font-bold rounded-xl px-5 py-3 hover:bg-ewf-green hover:text-white transition">Discuss Starter Package</a></article>
+      <article class="rounded-2xl p-7 bg-ewf-navy text-white shadow-ewf-lg border border-ewf-gold/40 relative"><span class="absolute top-4 right-4 text-[10px] bg-ewf-gold text-ewf-navy px-2 py-1 rounded-full font-extrabold uppercase">Core Offer</span><p class="text-xs uppercase tracking-widest font-extrabold text-ewf-goldLight mb-3">02 · Improve</p><h3 class="text-xl font-extrabold mb-3">Business Growth</h3><p class="text-sm text-slate-300 mb-5">Bring key daily operations into a more organised digital system and make better-informed decisions.</p><ul class="space-y-3 text-sm text-slate-200 mb-7"><li><i class="fa-solid fa-check text-ewf-gold mr-2"></i>POS and inventory options</li><li><i class="fa-solid fa-check text-ewf-gold mr-2"></i>Sales and expense records</li><li><i class="fa-solid fa-check text-ewf-gold mr-2"></i>Business reports and workflows</li></ul><a href="https://wa.me/2348062331041?text=Hello%20EWF%2C%20I%20am%20interested%20in%20the%20Business%20Growth%20package.%20Please%20discuss%20the%20options%20and%20pricing%20with%20me." target="_blank" rel="noopener noreferrer" class="block text-center bg-ewf-gold text-ewf-navy font-extrabold rounded-xl px-5 py-3 hover:bg-ewf-goldLight transition">Discuss Growth Package</a></article>
+      <article class="glass-card rounded-2xl p-7 card-hover"><p class="text-xs uppercase tracking-widest font-extrabold text-ewf-green mb-3">03 · Integrate</p><h3 class="text-xl font-extrabold text-ewf-navy mb-3">Business Enterprise</h3><p class="text-sm text-slate-600 mb-5">Connect customer engagement, digital platforms and operational processes through a tailored solution.</p><ul class="space-y-3 text-sm text-slate-700 mb-7"><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Website and AI assistant options</li><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Customer and workflow automation</li><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Custom integration and support</li></ul><a href="https://wa.me/2348062331041?text=Hello%20EWF%2C%20I%20would%20like%20to%20discuss%20a%20Business%20Enterprise%20solution%20for%20my%20organisation." target="_blank" rel="noopener noreferrer" class="block text-center bg-ewf-soft text-ewf-green font-bold rounded-xl px-5 py-3 hover:bg-ewf-green hover:text-white transition">Discuss Enterprise</a></article>
+    </div>
+    <p class="text-xs text-slate-500 text-center mt-6">Package names describe solution pathways, not fixed or automatic entitlements. Scope, delivery, support and fees require confirmation by EWF.</p>
+  </div>
+</section>
+
+<!-- CUSTOMER ACQUISITION & MARKETS -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto text-center mb-12"><span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">Where We Engage</span><h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4">Local Understanding, Nationwide Reach</h2><p class="text-slate-600 mt-4">EWF combines direct engagement, remote consultations, demonstrations and partnerships to support businesses across different markets</p></div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <article class="glass-card rounded-2xl p-7 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5"><i class="fa-solid fa-location-dot text-xl"></i></div><h3 class="text-xl font-extrabold text-ewf-navy mb-2">Okene - Middlebelt Region</h3><p class="text-sm text-slate-600 leading-relaxed mb-4">Direct business visits, demonstrations and referral relationships for retailers, schools, pharmacies, hospitality businesses, cooperatives and SMEs.</p><span class="text-xs font-extrabold uppercase tracking-wider text-ewf-green">Community business engagement</span></article>
+      <article class="glass-card rounded-2xl p-7 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5"><i class="fa-solid fa-building text-xl"></i></div><h3 class="text-xl font-extrabold text-ewf-navy mb-2">Abuja & FCT</h3><p class="text-sm text-slate-600 leading-relaxed mb-4">Corporate presentations and partnerships for institutions, NGOs, professional firms, real estate, logistics and growing organisations.</p><span class="text-xs font-extrabold uppercase tracking-wider text-ewf-green">Corporate and institutional engagement</span></article>
+      <article class="glass-card rounded-2xl p-7 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5"><i class="fa-solid fa-globe text-xl"></i></div><h3 class="text-xl font-extrabold text-ewf-navy mb-2">Across Nigeria</h3><p class="text-sm text-slate-600 leading-relaxed mb-4">Online enquiries, remote demonstrations, digital delivery and referral partnerships for SMEs, startups and organisations nationwide.</p><span class="text-xs font-extrabold uppercase tracking-wider text-ewf-green">Nationwide digital reach</span></article>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERSHIPS -->
+<section class="py-20 bg-ewf-cream border-y border-slate-200/60">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+    <div><span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">EWF Partner Network</span><h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4 mb-4">Build Opportunities Through Collaboration</h2><p class="text-slate-600 leading-relaxed mb-6">EWF welcomes suitable business development, technology, education, agriculture and renewable energy partnerships. Referral arrangements are discussed transparently and confirmed in writing for eligible projects.</p><ul class="grid sm:grid-cols-2 gap-3 text-sm text-slate-700"><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Business consultants</li><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>ICT and printing centres</li><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Accountants and advisers</li><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Business associations</li><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Schools and institutions</li><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Energy and AgroTech partners</li></ul></div>
+    <div class="ewf-gradient rounded-3xl p-8 md:p-10 text-white"><div class="w-14 h-14 rounded-2xl bg-ewf-gold text-ewf-navy flex items-center justify-center text-2xl mb-6"><i class="fa-solid fa-handshake"></i></div><h3 class="text-2xl font-extrabold mb-3">Become an EWF Referral Partner</h3><p class="text-sm text-slate-200 leading-relaxed mb-7">Introduce businesses and organisations that need practical digital solutions. EWF will discuss project suitability, referral terms and the next steps directly with you.</p><a href="https://eworldfeedersgloballink.netlify.app/#partner" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-ewf-gold text-ewf-navy font-extrabold px-6 py-3.5 rounded-xl hover:bg-ewf-goldLight transition">Explore Partnership <i class="fa-solid fa-arrow-right"></i></a></div>
   </div>
 </section>
 
 <!-- BUILD WITH EWF BANNER -->
 <section class="ewf-gradient text-white py-16 relative overflow-hidden">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
-      <div class="max-w-3xl">
-        <span class="inline-flex bg-white/10 border border-white/20 text-ewf-goldLight text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider mb-3">
-          Strategic Collaboration
-        </span>
-        <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2 mb-3">
-          Don't See Exactly What You Need?
-        </h2>
-        <p class="text-slate-200 leading-relaxed text-base">
-          Not every solution can be listed as a standard marketplace item. EWF can work with you to understand the problem, identify the right technical capabilities and explore an appropriate project, partnership or implementation pathway.
-        </p>
-      </div>
-
-      <a href="https://wa.me/2348062331041?text=Hello%20eWorldfeeders%20Global%20Link%2C%20I%20have%20a%20specific%20problem%20or%20project%20and%20would%20like%20to%20explore%20a%20solution." 
-         target="_blank" rel="noopener noreferrer" 
-         class="shrink-0 bg-ewf-gold hover:bg-ewf-goldLight text-ewf-navy font-extrabold px-8 py-4 rounded-xl shadow-xl transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
-        <i class="fa-brands fa-whatsapp text-lg"></i>
-        Start a Conversation
-      </a>
-    </div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col lg:flex-row items-center justify-between gap-8">
+    <div class="max-w-3xl"><span class="inline-flex bg-white/10 border border-white/20 text-ewf-goldLight text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider mb-3">Strategic Collaboration</span><h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2 mb-3">Don't See Exactly What You Need?</h2><p class="text-slate-200 leading-relaxed">Not every solution can be listed as a standard marketplace item. EWF can understand your challenge, identify technical capabilities and explore an appropriate project, partnership or implementation pathway.</p></div>
+    <a href="https://wa.me/2348062331041?text=Hello%20eWorldfeeders%20Global%20Link%2C%20I%20have%20a%20specific%20problem%20or%20project%20and%20would%20like%20to%20explore%20a%20solution." target="_blank" rel="noopener noreferrer" class="shrink-0 bg-ewf-gold hover:bg-ewf-goldLight text-ewf-navy font-extrabold px-8 py-4 rounded-xl shadow-xl transition-all flex items-center gap-2"><i class="fa-brands fa-whatsapp text-lg"></i>Start a Conversation</a>
   </div>
 </section>
 
 <!-- HOW WE WORK -->
-<section id="how-it-works" class="py-24 bg-white border-t border-slate-200/80">
+<section id="how-it-works" class="py-20 md:py-24 bg-white border-t border-slate-200/80">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center max-w-3xl mx-auto mb-16">
-      <span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">
-        Our Process
-      </span>
-      <h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4">
-        From Problem to Practical Solution
-      </h2>
+    <div class="text-center max-w-3xl mx-auto mb-14"><span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">Our Process</span><h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4">From Problem to Practical Solution</h2></div>
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-8">
+      <div class="text-center group"><div class="w-16 h-16 rounded-2xl bg-ewf-soft text-ewf-green border border-ewf-green/20 flex items-center justify-center text-xl font-extrabold mx-auto mb-5">01</div><h3 class="font-extrabold text-xl text-ewf-navy mb-2">Understand</h3><p class="text-sm text-slate-600 leading-relaxed">We understand your business, project, challenge or opportunity.</p></div>
+      <div class="text-center group"><div class="w-16 h-16 rounded-2xl bg-ewf-soft text-ewf-green border border-ewf-green/20 flex items-center justify-center text-xl font-extrabold mx-auto mb-5">02</div><h3 class="font-extrabold text-xl text-ewf-navy mb-2">Design</h3><p class="text-sm text-slate-600 leading-relaxed">We identify appropriate technology, resources and implementation pathways.</p></div>
+      <div class="text-center group"><div class="w-16 h-16 rounded-2xl bg-amber-100 text-amber-800 border border-amber-300/40 flex items-center justify-center text-xl font-extrabold mx-auto mb-5">03</div><h3 class="font-extrabold text-xl text-ewf-navy mb-2">Implement</h3><p class="text-sm text-slate-600 leading-relaxed">We develop, coordinate or facilitate implementation with suitable capabilities.</p></div>
+      <div class="text-center group"><div class="w-16 h-16 rounded-2xl bg-ewf-soft text-ewf-green border border-ewf-green/20 flex items-center justify-center text-xl font-extrabold mx-auto mb-5">04</div><h3 class="font-extrabold text-xl text-ewf-navy mb-2">Grow</h3><p class="text-sm text-slate-600 leading-relaxed">We explore improvement, adoption, sustainability and opportunities to scale.</p></div>
     </div>
+  </div>
+</section>
 
-    <div class="grid md:grid-cols-4 gap-8">
-      <div class="text-center group">
-        <div class="w-16 h-16 rounded-2xl bg-ewf-soft text-ewf-green border border-ewf-green/20 flex items-center justify-center text-xl font-extrabold mx-auto mb-5 shadow-sm group-hover:bg-ewf-green group-hover:text-white transition-all">
-          01
-        </div>
-        <h3 class="font-extrabold text-xl text-ewf-navy mb-2">Understand</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          We understand your business, project, challenge or opportunity.
-        </p>
-      </div>
-
-      <div class="text-center group">
-        <div class="w-16 h-16 rounded-2xl bg-ewf-soft text-ewf-green border border-ewf-green/20 flex items-center justify-center text-xl font-extrabold mx-auto mb-5 shadow-sm group-hover:bg-ewf-green group-hover:text-white transition-all">
-          02
-        </div>
-        <h3 class="font-extrabold text-xl text-ewf-navy mb-2">Design</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          We identify the appropriate technology, resources and implementation pathway.
-        </p>
-      </div>
-
-      <div class="text-center group">
-        <div class="w-16 h-16 rounded-2xl bg-amber-100 text-amber-800 border border-amber-300/40 flex items-center justify-center text-xl font-extrabold mx-auto mb-5 shadow-sm group-hover:bg-ewf-gold group-hover:text-ewf-navy transition-all">
-          03
-        </div>
-        <h3 class="font-extrabold text-xl text-ewf-navy mb-2">Implement</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          We develop, coordinate or facilitate implementation with suitable technical capabilities.
-        </p>
-      </div>
-
-      <div class="text-center group">
-        <div class="w-16 h-16 rounded-2xl bg-ewf-soft text-ewf-green border border-ewf-green/20 flex items-center justify-center text-xl font-extrabold mx-auto mb-5 shadow-sm group-hover:bg-ewf-green group-hover:text-white transition-all">
-          04
-        </div>
-        <h3 class="font-extrabold text-xl text-ewf-navy mb-2">Grow</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          We explore improvement, adoption, sustainability and opportunities for scale.
-        </p>
-      </div>
-    </div>
+<!-- CUSTOMER RETENTION -->
+<section class="py-20 bg-ewf-cream">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+    <div><span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">Customer Comeback Strategy</span><h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4 mb-4">Turn Customer Records Into Stronger Relationships</h2><p class="text-slate-600 leading-relaxed mb-5">Customer acquisition is only one part of sustainable growth. EWF can help businesses organise customer information and develop responsible follow-up processes that support repeat engagement.</p><ul class="space-y-3 text-sm text-slate-700"><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Customer database organisation</li><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Customer categories and inactive-customer identification</li><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Follow-up and comeback campaign planning</li><li><i class="fa-solid fa-check text-ewf-green mr-2"></i>Repeat engagement tracking and reporting</li></ul></div>
+    <div class="bg-white rounded-3xl border border-slate-200 p-8 shadow-ewf"><div class="flex items-center gap-4 mb-6"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center text-xl"><i class="fa-solid fa-arrows-rotate"></i></div><div><h3 class="font-extrabold text-ewf-navy">Customer Retention Support</h3><p class="text-xs text-slate-500">A service pathway designed around your customer records</p></div></div><p class="text-sm text-slate-600 leading-relaxed mb-7">Ask EWF how a structured customer engagement system could fit your business, existing tools and customer communication preferences.</p><a href="https://wa.me/2348062331041?text=Hello%20EWF%2C%20I%20want%20to%20discuss%20a%20customer%20retention%20and%20comeback%20system%20for%20my%20business." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-ewf-green text-white font-bold px-6 py-3 rounded-xl hover:bg-ewf-forest transition"><i class="fa-brands fa-whatsapp"></i>Discuss Customer Comeback</a></div>
   </div>
 </section>
 
 <!-- EWF ACADEMY -->
 <section class="ewf-gradient text-white py-20 relative overflow-hidden">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    <div class="flex flex-col md:flex-row items-center justify-between gap-10">
-      <div class="max-w-2xl">
-        <span class="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-ewf-goldLight px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
-          <i class="fa-solid fa-graduation-cap"></i> EWF Academy
-        </span>
-        <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4">
-          Developing the People Behind the Technology
-        </h2>
-        <p class="text-slate-200 leading-relaxed">
-          EWF's education initiative focuses on practical digital and technology skills, including AI Prompt Engineering, software development, digital innovation and other emerging capabilities.
-        </p>
-      </div>
-
-      <a href="https://ewf-edu.netlify.app/" target="_blank" rel="noopener noreferrer" 
-         class="shrink-0 bg-ewf-gold hover:bg-ewf-goldLight text-ewf-navy font-extrabold px-8 py-4 rounded-xl shadow-xl transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
-        Visit EWF Academy <i class="fa-solid fa-arrow-right"></i>
-      </a>
-    </div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col md:flex-row items-center justify-between gap-10">
+    <div class="max-w-2xl"><span class="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-ewf-goldLight px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-4"><i class="fa-solid fa-graduation-cap"></i>EWF Academy</span><h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4">Developing the People Behind the Technology</h2><p class="text-slate-200 leading-relaxed">EWF's education initiative focuses on practical digital and technology skills, including AI Prompt Engineering, software development, digital innovation and emerging capabilities.</p></div>
+    <a href="https://ewf-edu.netlify.app/" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-ewf-gold hover:bg-ewf-goldLight text-ewf-navy font-extrabold px-8 py-4 rounded-xl shadow-xl transition-all flex items-center gap-2">Visit EWF Academy <i class="fa-solid fa-arrow-right"></i></a>
   </div>
 </section>
 
-<!-- CONTACT / LEAD CONVERSION -->
-<section id="contact" class="py-24 bg-ewf-cream border-t border-slate-200/60">
+<!-- CONTACT -->
+<section id="contact" class="py-20 md:py-24 bg-ewf-cream border-t border-slate-200/60">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="bg-white rounded-3xl p-8 md:p-14 shadow-xl border border-slate-200/80 text-center relative overflow-hidden">
-
-      <span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">
-        Let's Build Something Useful
-      </span>
-
-      <h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4 mb-4">
-        Have a Problem, Project or Opportunity?
-      </h2>
-
-      <p class="text-slate-600 max-w-2xl mx-auto leading-relaxed mb-10 text-base">
-        You do not need to know exactly what technology you need. Tell EWF what you are trying to achieve and we can explore the appropriate solution, technical requirement or partnership pathway together.
-      </p>
-
+    <div class="bg-white rounded-3xl p-8 md:p-14 shadow-xl border border-slate-200/80 text-center">
+      <span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">Let's Build Something Useful</span>
+      <h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4 mb-4">Have a Problem, Project or Opportunity?</h2>
+      <p class="text-slate-600 max-w-2xl mx-auto leading-relaxed mb-10">You do not need to know exactly what technology you need. Tell EWF what you are trying to achieve and we can explore the appropriate solution, technical requirement or partnership pathway together.</p>
       <div class="flex flex-wrap justify-center gap-4">
-        <a href="https://wa.me/2348062331041?text=Hello%20eWorldfeeders%20Global%20Link%2C%20I%20have%20a%20problem%20or%20project%20I%20would%20like%20EWF%20to%20help%20me%20solve.%0A%0AMy%20requirement%3A" 
-           target="_blank" rel="noopener noreferrer" 
-           class="bg-ewf-green hover:bg-ewf-forest text-white font-extrabold px-8 py-4 rounded-xl shadow-lg transition-all flex items-center gap-2">
-          <i class="fa-brands fa-whatsapp text-xl"></i>
-          Tell EWF Your Requirement
-        </a>
-
-        <a href="mailto:eworldfeedersgloballink@gmail.com?subject=EWF%20Solution%20Marketplace%20Enquiry" 
-           class="border border-slate-300 bg-slate-50 hover:bg-slate-100 text-ewf-navy font-bold px-8 py-4 rounded-xl transition-all flex items-center gap-2">
-          <i class="fa-solid fa-envelope text-ewf-green"></i>
-          Send an Email
-        </a>
+        <a href="https://wa.me/2348062331041?text=Hello%20eWorldfeeders%20Global%20Link%2C%20I%20have%20a%20problem%20or%20project%20I%20would%20like%20EWF%20to%20help%20me%20solve.%0A%0AMy%20requirement%3A" target="_blank" rel="noopener noreferrer" class="bg-ewf-green hover:bg-ewf-forest text-white font-extrabold px-8 py-4 rounded-xl shadow-lg transition-all flex items-center gap-2"><i class="fa-brands fa-whatsapp text-xl"></i>Tell EWF Your Requirement</a>
+        <a href="mailto:eworldfeedersgloballink@gmail.com?subject=EWF%20Solution%20Marketplace%20Enquiry" class="border border-slate-300 bg-slate-50 hover:bg-slate-100 text-ewf-navy font-bold px-8 py-4 rounded-xl transition-all flex items-center gap-2"><i class="fa-solid fa-envelope text-ewf-green"></i>Send an Email</a>
       </div>
-
     </div>
   </div>
 </section>
+</main>
 
 <!-- FOOTER -->
 <footer class="bg-ewf-navy text-slate-300 pt-16 pb-8 border-t border-ewf-emerald/10">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-14">
-
-      <!-- BRAND -->
       <div>
-        <div class="flex items-center gap-3.5 mb-5">
-          <div class="w-10 h-10 rounded-xl bg-ewf-green flex items-center justify-center text-white font-black text-base shadow-sm">
-            EWF
-          </div>
-          <div>
-            <div class="font-extrabold text-white text-lg leading-none">
-              eWorldfeeders
-            </div>
-            <div class="text-xs text-ewf-gold font-bold uppercase tracking-wider mt-1">
-              Global Link
-            </div>
-          </div>
-        </div>
-
-        <p class="text-sm text-slate-400 leading-relaxed mb-6">
-          A Nigerian technology-driven enterprise building and coordinating practical digital, energy, AgroTech and business solutions.
-        </p>
-
-        <p class="text-sm font-bold text-ewf-goldLight flex items-center gap-2">
-          <i class="fa-solid fa-star text-xs"></i> Living For Humanity Is Our Number One.
-        </p>
+        <div class="flex items-center gap-3.5 mb-5"><div class="w-10 h-10 rounded-xl bg-ewf-green flex items-center justify-center text-white font-black">EWF</div><div><div class="font-extrabold text-white text-lg leading-none">eWorldfeeders</div><div class="text-xs text-ewf-gold font-bold uppercase tracking-wider mt-1">Global Link</div></div></div>
+        <p class="text-sm text-slate-400 leading-relaxed mb-6">A Nigerian technology-driven enterprise building and coordinating practical digital, energy, AgroTech and business solutions.</p>
+        <p class="text-sm font-bold text-ewf-goldLight flex items-center gap-2"><i class="fa-solid fa-star text-xs"></i>Living For Humanity Is Our Number One</p>
       </div>
-
-      <!-- ECOSYSTEM -->
-      <div>
-        <h4 class="text-white font-extrabold text-base mb-5">EWF Ecosystem</h4>
-        <ul class="space-y-3 text-sm">
-          <li>
-            <a href="https://eworldfeedersgloballink.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition flex items-center gap-2">
-              <i class="fa-solid fa-globe text-ewf-green"></i> Main EWF Website
-            </a>
-          </li>
-          <li>
-            <a href="https://ewfpartners.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition flex items-center gap-2">
-              <i class="fa-solid fa-seedling text-ewf-green"></i> Agro Partners
-            </a>
-          </li>
-          <li>
-            <a href="https://eworldfeedersgloballink.netlify.app/#partner" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition flex items-center gap-2">
-              <i class="fa-solid fa-handshake text-ewf-green"></i> General Partnership
-            </a>
-          </li>
-          <li>
-            <a href="https://ewf-edu.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition flex items-center gap-2">
-              <i class="fa-solid fa-graduation-cap text-ewf-gold"></i> EWF Academy
-            </a>
-          </li>
-          <li>
-            <a href="https://www.facebook.com/eworldfeedersgloballink" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition flex items-center gap-2">
-              <i class="fa-brands fa-facebook text-blue-400"></i> Official Facebook
-            </a>
-          </li>
-        </ul>
-      </div>
-
-      <!-- SOLUTIONS -->
-      <div>
-        <h4 class="text-white font-extrabold text-base mb-5">Solution Areas</h4>
-        <ul class="space-y-2.5 text-sm text-slate-400">
-          <li>Technology & Software</li>
-          <li>AI & Automation</li>
-          <li>AgroTech</li>
-          <li>Renewable Energy</li>
-          <li>FinTech Automation</li>
-          <li>Digital Transformation</li>
-          <li>Web3 & Digital Assets</li>
-          <li>Human Development</li>
-        </ul>
-      </div>
-
-      <!-- CONTACT -->
-      <div>
-        <h4 class="text-white font-extrabold text-base mb-5">Connect With EWF</h4>
-        <ul class="space-y-4 text-sm">
-          <li class="flex items-start gap-3">
-            <i class="fa-brands fa-whatsapp text-ewf-emerald text-lg mt-0.5"></i>
-            <a href="https://wa.me/2348062331041" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition">
-              +234 806 233 1041
-            </a>
-          </li>
-          <li class="flex items-start gap-3">
-            <i class="fa-solid fa-envelope text-ewf-emerald mt-1"></i>
-            <a href="mailto:eworldfeedersgloballink@gmail.com" class="hover:text-ewf-goldLight transition break-all">
-              eworldfeedersgloballink@gmail.com
-            </a>
-          </li>
-          <li class="flex items-start gap-3">
-            <i class="fa-solid fa-globe text-ewf-emerald mt-1"></i>
-            <a href="https://eworldfeedersgloballink.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight transition">
-              eworldfeedersgloballink.netlify.app
-            </a>
-          </li>
-        </ul>
-      </div>
-
+      <div><h4 class="text-white font-extrabold text-base mb-5">EWF Ecosystem</h4><ul class="space-y-3 text-sm">
+        <li><a href="https://eworldfeedersgloballink.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight"><i class="fa-solid fa-globe text-ewf-green mr-2"></i>Main EWF Website</a></li>
+        <li><a href="https://ewfpartners.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight"><i class="fa-solid fa-seedling text-ewf-green mr-2"></i>Agro Partners</a></li>
+        <li><a href="https://eworldfeedersgloballink.netlify.app/#partner" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight"><i class="fa-solid fa-handshake text-ewf-green mr-2"></i>General Partnership</a></li>
+        <li><a href="https://ewf-edu.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight"><i class="fa-solid fa-graduation-cap text-ewf-gold mr-2"></i>EWF Academy</a></li>
+        <li><a href="https://www.facebook.com/eworldfeedersgloballink" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight"><i class="fa-brands fa-facebook text-blue-400 mr-2"></i>Official Facebook</a></li>
+      </ul></div>
+      <div><h4 class="text-white font-extrabold text-base mb-5">Solution Areas</h4><ul class="space-y-2.5 text-sm text-slate-400"><li>Technology & Software</li><li>AI & Automation</li><li>AgroTech</li><li>Renewable Energy</li><li>FinTech Automation</li><li>Digital Transformation</li><li>Web3 & Digital Assets</li><li>Human Development</li></ul></div>
+      <div><h4 class="text-white font-extrabold text-base mb-5">Connect With EWF</h4><ul class="space-y-4 text-sm">
+        <li class="flex items-start gap-3"><i class="fa-brands fa-whatsapp text-ewf-emerald text-lg mt-0.5"></i><a href="https://wa.me/2348062331041" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight">+234 806 233 1041</a></li>
+        <li class="flex items-start gap-3"><i class="fa-solid fa-envelope text-ewf-emerald mt-1"></i><a href="mailto:eworldfeedersgloballink@gmail.com" class="hover:text-ewf-goldLight break-all">eworldfeedersgloballink@gmail.com</a></li>
+        <li class="flex items-start gap-3"><i class="fa-solid fa-globe text-ewf-emerald mt-1"></i><a href="https://eworldfeedersgloballink.netlify.app/" target="_blank" rel="noopener noreferrer" class="hover:text-ewf-goldLight">eworldfeedersgloballink.netlify.app</a></li>
+      </ul></div>
     </div>
-
     <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-400">
       <p>© <span id="year"></span> eWorldfeeders Global Link. All Rights Reserved.</p>
       <p class="font-medium text-slate-500">Technology • Agriculture • Energy • Human Development</p>
@@ -880,381 +435,192 @@
   </div>
 </footer>
 
+<!-- VIRTUAL EWF ASSISTANT -->
+<div class="fixed bottom-5 right-5 z-[70] flex flex-col items-end gap-3">
+  <section id="chatPanel" class="chat-panel closed w-[min(92vw,390px)] h-[min(74vh,590px)] bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col" aria-label="EWF virtual assistant" aria-hidden="true">
+    <div class="bg-ewf-navy text-white p-4 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-ewf-green flex items-center justify-center text-xl"><i class="fa-solid fa-robot"></i></div>
+        <div><h2 class="font-extrabold text-sm">EWF Virtual Assistant</h2><p class="text-[11px] text-emerald-200">EWF ecosystem information desk</p></div>
+      </div>
+      <button id="chatClose" type="button" aria-label="Close assistant" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div id="chatMessages" class="chat-scroll flex-1 overflow-y-auto p-4 space-y-3 bg-ewf-cream" aria-live="polite">
+      <div class="chat-message mr-auto"><div class="chat-bubble bg-white border border-slate-200 rounded-2xl rounded-tl-sm p-3 text-sm text-slate-700 shadow-sm">Welcome to eWorldfeeders Global Link. I can explain our services, business automation solutions, ecosystem platforms, partnerships and how to get started. For prices, quotations, payments and transactions, I will connect you with our human team on WhatsApp.</div></div>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" class="quick-question text-xs bg-white border border-ewf-green/20 text-ewf-green font-bold rounded-full px-3 py-2" data-question="What does EWF do?">What does EWF do?</button>
+        <button type="button" class="quick-question text-xs bg-white border border-ewf-green/20 text-ewf-green font-bold rounded-full px-3 py-2" data-question="Tell me about business automation">Business automation</button>
+        <button type="button" class="quick-question text-xs bg-white border border-ewf-green/20 text-ewf-green font-bold rounded-full px-3 py-2" data-question="How can I contact EWF?">Contact EWF</button>
+      </div>
+    </div>
+    <div class="p-3 border-t border-slate-200 bg-white">
+      <p class="text-[10px] text-slate-500 mb-2">Do not share passwords, PINs, card details or confidential financial information with this assistant</p>
+      <form id="chatForm" class="flex items-end gap-2">
+        <label class="sr-only" for="chatInput">Ask EWF a question</label>
+        <textarea id="chatInput" rows="1" maxlength="700" placeholder="Ask about EWF or our solutions..." class="flex-1 resize-none max-h-24 min-h-11 rounded-xl border border-slate-300 px-3 py-3 text-sm text-slate-800 focus:border-ewf-green focus:ring-2 focus:ring-ewf-green/10"></textarea>
+        <button type="submit" aria-label="Send message" class="w-11 h-11 shrink-0 rounded-xl bg-ewf-green hover:bg-ewf-forest text-white flex items-center justify-center"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+      <a id="chatWhatsApp" href="https://wa.me/2348062331041?text=Hello%20EWF%2C%20I%20need%20to%20speak%20with%20a%20team%20member." target="_blank" rel="noopener noreferrer" class="mt-2 flex items-center justify-center gap-2 text-xs font-extrabold text-ewf-green hover:text-ewf-forest"><i class="fa-brands fa-whatsapp text-base"></i>Continue with a human on WhatsApp</a>
+    </div>
+  </section>
+  <button id="chatToggle" type="button" aria-label="Open EWF virtual assistant" aria-expanded="false" aria-controls="chatPanel" class="flex items-center gap-3 bg-ewf-green hover:bg-ewf-forest text-white font-extrabold px-5 py-4 rounded-full shadow-xl shadow-emerald-900/20 transition hover:-translate-y-1">
+    <span class="relative flex w-3 h-3"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-ewf-gold opacity-75"></span><span class="relative inline-flex rounded-full w-3 h-3 bg-ewf-gold"></span></span>
+    <i class="fa-solid fa-comments text-lg"></i><span class="text-sm">Ask EWF</span>
+  </button>
+</div>
+
 <!-- JAVASCRIPT -->
 <script>
-/* CONFIGURATION */
-const EWF_WHATSAPP = "2348062331041";
+"use strict";
+
+/* CENTRAL CONFIGURATION — update this number in one place if EWF changes its official WhatsApp */
+const EWF_CONFIG = {
+  whatsapp: "2348062331041",
+  email: "eworldfeedersgloballink@gmail.com",
+  website: "https://eworldfeedersgloballink.netlify.app/",
+  marketplace: "https://ewfsolutionmarketplace.netlify.app/",
+  academy: "https://ewf-edu.netlify.app/",
+  agro: "https://ewfpartners.netlify.app/",
+  partnership: "https://eworldfeedersgloballink.netlify.app/#partner",
+  facebook: "https://www.facebook.com/eworldfeedersgloballink"
+};
 
 /* MARKETPLACE DATA */
 const products = [
-  /* TECHNOLOGY */
-  {
-    category: "technology",
-    name: "Custom Business Websites",
-    description: "Professional responsive websites designed around your organization's goals, services, credibility and digital presence.",
-    delivery: "Project Based",
-    ideal: "Businesses, organizations & professionals",
-    icon: "fa-laptop-code"
-  },
-  {
-    category: "technology",
-    name: "Business Management Software",
-    description: "Custom digital systems for organizations that need better records, reporting, workflows and operational management.",
-    delivery: "Project Based",
-    ideal: "SMEs & organizations",
-    icon: "fa-gears"
-  },
-  {
-    category: "technology",
-    name: "POS & Inventory Solutions",
-    description: "Digital tools for sales recording, inventory management, receipts and business reporting.",
-    delivery: "Project Based",
-    ideal: "Retailers & businesses",
-    icon: "fa-cash-register"
-  },
-  {
-    category: "technology",
-    name: "School Digital Systems",
-    description: "Digital systems supporting school administration, results management and other institutional workflows.",
-    delivery: "Project Based",
-    ideal: "Schools & education providers",
-    icon: "fa-school"
-  },
-
-  /* AI */
-  {
-    category: "ai",
-    name: "AI Prompt Engineering",
-    description: "Practical prompt engineering support for individuals, businesses and teams seeking to use AI more effectively.",
-    delivery: "Training / Consultation",
-    ideal: "Professionals & businesses",
-    icon: "fa-terminal"
-  },
-  {
-    category: "ai",
-    name: "AI Business Training",
-    description: "Practical training covering responsible AI adoption, prompting, productivity workflows and business applications.",
-    delivery: "Scheduled Training",
-    ideal: "Teams & organizations",
-    icon: "fa-chalkboard-user"
-  },
-  {
-    category: "ai",
-    name: "AI Workflow Development",
-    description: "AI-assisted workflows for repetitive business, communication and information tasks.",
-    delivery: "Project Based",
-    ideal: "Businesses & organizations",
-    icon: "fa-robot"
-  },
-  {
-    category: "ai",
-    name: "AI & Digital Innovation Consulting",
-    description: "Strategic guidance for organizations exploring practical applications of AI and digital technologies.",
-    delivery: "Consultation",
-    ideal: "Organizations & entrepreneurs",
-    icon: "fa-brain"
-  },
-
-  /* AGRICULTURE */
-  {
-    category: "agriculture",
-    name: "Farm Digitization",
-    description: "Digital approaches for farm records, planning, monitoring, production information and agricultural operations.",
-    delivery: "Project Based",
-    ideal: "Farmers & farm businesses",
-    icon: "fa-wheat-awn"
-  },
-  {
-    category: "agriculture",
-    name: "AgroTech Development",
-    description: "Technology-enabled agriculture solutions developed or coordinated according to specific farm and project requirements.",
-    delivery: "Project Based",
-    ideal: "Farmers & agro businesses",
-    icon: "fa-tractor"
-  },
-  {
-    category: "agriculture",
-    name: "Agricultural Partnership",
-    description: "Opportunities to connect agricultural stakeholders around production, distribution, market access and development initiatives.",
-    delivery: "Partnership Based",
-    ideal: "Farmers & agro stakeholders",
-    icon: "fa-handshake"
-  },
-  {
-    category: "agriculture",
-    name: "Agricultural Market Linkages",
-    description: "Exploring connections between farmers, businesses, processors, distributors and other agricultural stakeholders.",
-    delivery: "Partnership Based",
-    ideal: "Farmers & businesses",
-    icon: "fa-chart-line"
-  },
-
-  /* ENERGY */
-  {
-    category: "energy",
-    name: "Solar Energy Assessment",
-    description: "Assessment and planning support for solar power requirements across homes, businesses, farms and facilities.",
-    delivery: "Project Based",
-    ideal: "Homes, businesses & farms",
-    icon: "fa-solar-panel"
-  },
-  {
-    category: "energy",
-    name: "Solar System Design",
-    description: "Solar system sizing and design support based on power requirements and operating conditions.",
-    delivery: "Project Based",
-    ideal: "Businesses & facilities",
-    icon: "fa-compass-drafting"
-  },
-  {
-    category: "energy",
-    name: "Renewable Energy Partnerships",
-    description: "Collaboration opportunities around clean-energy projects, technical implementation and deployment.",
-    delivery: "Partnership Based",
-    ideal: "Energy professionals & organizations",
-    icon: "fa-plug-circle-bolt"
-  },
-
-  /* FINTECH */
-  {
-    category: "fintech",
-    name: "Cooperative Management System",
-    description: "Digital tools for cooperative records, savings, loans, shares, member management, transactions and reporting.",
-    delivery: "Project Based",
-    ideal: "Cooperatives & associations",
-    icon: "fa-users-gear"
-  },
-  {
-    category: "fintech",
-    name: "FinTech Automation",
-    description: "Business-oriented financial record and workflow automation designed around organizational requirements.",
-    delivery: "Project Based",
-    ideal: "Organizations & enterprises",
-    icon: "fa-money-bill-transfer"
-  },
-
-  /* BUSINESS */
-  {
-    category: "business",
-    name: "Digital Transformation",
-    description: "Helping traditional businesses identify processes that can be improved through digital systems and technology.",
-    delivery: "Consultation / Project",
-    ideal: "Traditional businesses",
-    icon: "fa-chart-pie"
-  },
-  {
-    category: "business",
-    name: "Business Digital Presence",
-    description: "Web presence, business information systems and digital assets designed to improve visibility and credibility.",
-    delivery: "Project Based",
-    ideal: "Businesses & professionals",
-    icon: "fa-globe"
-  },
-  {
-    category: "business",
-    name: "Corporate Branding",
-    description: "Professional visual identity, company profiles, marketing materials and digital brand assets.",
-    delivery: "Project Based",
-    ideal: "Businesses & organizations",
-    icon: "fa-pen-nib"
-  },
-  {
-    category: "business",
-    name: "Digital Marketing Support",
-    description: "Digital communication, online visibility and campaign support tailored to organizational objectives.",
-    delivery: "Project / Retainer",
-    ideal: "Businesses & organizations",
-    icon: "fa-bullhorn"
-  },
-
-  /* WEB3 */
-  {
-    category: "web3",
-    name: "Digital Asset Development",
-    description: "Exploration and development support for technology-enabled digital asset and Web3 ecosystem concepts.",
-    delivery: "Project / Consultation",
-    ideal: "Technology projects",
-    icon: "fa-cubes"
-  },
-  {
-    category: "web3",
-    name: "Web3 Integration",
-    description: "Exploring practical ways Web3 technologies can connect with digital products, communities and emerging ecosystems.",
-    delivery: "Consultation / Project",
-    ideal: "Digital projects",
-    icon: "fa-link"
-  },
-
-  /* DEVELOPMENT */
-  {
-    category: "development",
-    name: "AI Prompt Engineering Training",
-    description: "Practical learning pathway designed to help participants develop useful AI prompting and workflow skills.",
-    delivery: "Training",
-    ideal: "Students & professionals",
-    icon: "fa-graduation-cap"
-  },
-  {
-    category: "development",
-    name: "Digital Skills Development",
-    description: "Practical digital and technology capability development for individuals and organizations.",
-    delivery: "Training",
-    ideal: "Individuals & teams",
-    icon: "fa-laptop"
-  }
+  {category:"technology",name:"Custom Business Websites",description:"Professional responsive websites designed around your organisation's goals, services, credibility and digital presence.",delivery:"Project Based",ideal:"Businesses, organisations and professionals",icon:"fa-laptop-code",keywords:"web design landing page ecommerce online store"},
+  {category:"technology",name:"Business Management Software",description:"Custom digital systems for organisations that need better records, reporting, workflows and operational management.",delivery:"Project Based",ideal:"SMEs and organisations",icon:"fa-gears",keywords:"management system crm records"},
+  {category:"technology",name:"POS & Inventory Solutions",description:"Digital tools for sales recording, inventory management, receipts, stock monitoring and business reporting.",delivery:"Project Based",ideal:"Retailers, supermarkets and businesses",icon:"fa-cash-register",keywords:"point of sale stock sales retail"},
+  {category:"technology",name:"School Digital Systems",description:"Digital systems supporting school administration, results management and institutional workflows.",delivery:"Project Based",ideal:"Schools and education providers",icon:"fa-school",keywords:"school portal result student"},
+  {category:"ai",name:"AI Prompt Engineering",description:"Practical prompt engineering support for individuals, businesses and teams seeking to use AI more effectively.",delivery:"Training / Consultation",ideal:"Professionals and businesses",icon:"fa-terminal",keywords:"chatgpt prompt training"},
+  {category:"ai",name:"AI Business Training",description:"Practical training covering responsible AI adoption, prompting, productivity workflows and business applications.",delivery:"Scheduled Training",ideal:"Teams and organisations",icon:"fa-chalkboard-user",keywords:"artificial intelligence course"},
+  {category:"ai",name:"AI Workflow Development",description:"AI-assisted workflows for repetitive business, communication and information tasks.",delivery:"Project Based",ideal:"Businesses and organisations",icon:"fa-robot",keywords:"chatbot automation assistant"},
+  {category:"ai",name:"AI & Digital Innovation Consulting",description:"Strategic guidance for organisations exploring practical applications of AI and digital technologies.",delivery:"Consultation",ideal:"Organisations and entrepreneurs",icon:"fa-brain",keywords:"digital strategy"},
+  {category:"agriculture",name:"Farm Digitisation",description:"Digital approaches for farm records, planning, monitoring, production information and agricultural operations.",delivery:"Project Based",ideal:"Farmers and farm businesses",icon:"fa-wheat-awn",keywords:"farm agriculture"},
+  {category:"agriculture",name:"AgroTech Development",description:"Technology-enabled agriculture solutions developed or coordinated according to specific farm and project requirements.",delivery:"Project Based",ideal:"Farmers and agro businesses",icon:"fa-tractor",keywords:"smart agriculture"},
+  {category:"agriculture",name:"Agricultural Partnership",description:"Opportunities to connect agricultural stakeholders around production, distribution, market access and development initiatives.",delivery:"Partnership Based",ideal:"Farmers and agro stakeholders",icon:"fa-handshake",keywords:"agro partners"},
+  {category:"agriculture",name:"Agricultural Market Linkages",description:"Exploring connections between farmers, businesses, processors, distributors and other agricultural stakeholders.",delivery:"Partnership Based",ideal:"Farmers and businesses",icon:"fa-chart-line",keywords:"farmers market"},
+  {category:"energy",name:"Solar Energy Assessment",description:"Assessment and planning support for solar power requirements across homes, businesses, farms and facilities.",delivery:"Project Based",ideal:"Homes, businesses and farms",icon:"fa-solar-panel",keywords:"solar power inverter battery"},
+  {category:"energy",name:"Solar System Design",description:"Solar system sizing and design support based on power requirements and operating conditions.",delivery:"Project Based",ideal:"Businesses and facilities",icon:"fa-compass-drafting",keywords:"solar design panels"},
+  {category:"energy",name:"Renewable Energy Partnerships",description:"Collaboration opportunities around clean-energy projects, technical implementation and deployment.",delivery:"Partnership Based",ideal:"Energy professionals and organisations",icon:"fa-plug-circle-bolt",keywords:"renewable clean energy"},
+  {category:"fintech",name:"Cooperative Management System",description:"Digital tools for cooperative records, savings, loans, shares, member management, transactions and reporting.",delivery:"Project Based",ideal:"Cooperatives and associations",icon:"fa-users-gear",keywords:"cooperative thrift society"},
+  {category:"fintech",name:"FinTech Automation",description:"Business-oriented financial record and workflow automation designed around organisational requirements.",delivery:"Project Based",ideal:"Organisations and enterprises",icon:"fa-money-bill-transfer",keywords:"finance accounting"},
+  {category:"business",name:"Digital Transformation",description:"Helping traditional businesses identify processes that can be improved through digital systems and technology.",delivery:"Consultation / Project",ideal:"Traditional businesses",icon:"fa-chart-pie",keywords:"business automation"},
+  {category:"business",name:"Business Digital Presence",description:"Web presence, business information systems and digital assets designed to improve visibility and credibility.",delivery:"Project Based",ideal:"Businesses and professionals",icon:"fa-globe",keywords:"online visibility profile"},
+  {category:"business",name:"Corporate Branding",description:"Professional visual identity, company profiles, marketing materials and digital brand assets.",delivery:"Project Based",ideal:"Businesses and organisations",icon:"fa-pen-nib",keywords:"graphic design identity"},
+  {category:"business",name:"Digital Marketing Support",description:"Digital communication, online visibility and campaign support tailored to organisational objectives.",delivery:"Project / Retainer",ideal:"Businesses and organisations",icon:"fa-bullhorn",keywords:"advertising social media"},
+  {category:"business",name:"Customer Comeback Systems",description:"Customer database organisation, follow-up campaigns and repeat-customer engagement workflows.",delivery:"Project / Retainer",ideal:"Retailers and service businesses",icon:"fa-arrows-rotate",keywords:"crm retention customer followup"},
+  {category:"web3",name:"Digital Asset Development",description:"Exploration and development support for technology-enabled digital asset and Web3 ecosystem concepts.",delivery:"Project / Consultation",ideal:"Technology projects",icon:"fa-cubes",keywords:"blockchain"},
+  {category:"web3",name:"Web3 Integration",description:"Exploring practical ways Web3 technologies can connect with digital products, communities and emerging ecosystems.",delivery:"Consultation / Project",ideal:"Digital projects",icon:"fa-link",keywords:"web3 blockchain"},
+  {category:"development",name:"AI Prompt Engineering Training",description:"Practical learning pathway designed to help participants develop useful AI prompting and workflow skills.",delivery:"Training",ideal:"Students and professionals",icon:"fa-graduation-cap",keywords:"academy education"},
+  {category:"development",name:"Digital Skills Development",description:"Practical digital and technology capability development for individuals and organisations.",delivery:"Training",ideal:"Individuals and teams",icon:"fa-laptop",keywords:"digital literacy"}
 ];
 
-/* STATE */
+const categoryLabels = {
+  technology:"Technology",ai:"AI",agriculture:"AgroTech",energy:"Energy",
+  fintech:"FinTech",business:"Business",web3:"Web3",development:"Training"
+};
+
 let activeCategory = "all";
 let searchTerm = "";
 
-/* WHATSAPP BUILDER */
 function whatsappLink(message) {
-  return `https://wa.me/${EWF_WHATSAPP}?text=${encodeURIComponent(message)}`;
+  return `https://wa.me/${EWF_CONFIG.whatsapp}?text=${encodeURIComponent(message)}`;
 }
 
-/* FILTER PRODUCTS */
 function getFilteredProducts() {
   return products.filter(product => {
     const categoryMatch = activeCategory === "all" || product.category === activeCategory;
-    const searchable = `${product.name} ${product.description} ${product.ideal} ${product.delivery}`.toLowerCase();
-    const searchMatch = !searchTerm || searchable.includes(searchTerm.toLowerCase());
-    return categoryMatch && searchMatch;
+    const searchable = `${product.name} ${product.description} ${product.ideal} ${product.delivery} ${product.keywords || ""}`.toLowerCase();
+    return categoryMatch && (!searchTerm || searchable.includes(searchTerm.toLowerCase()));
   });
 }
 
-/* CATEGORY DISPLAY LABELS */
-const categoryLabels = {
-  technology: "Technology",
-  ai: "AI",
-  agriculture: "AgroTech",
-  energy: "Energy",
-  fintech: "FinTech",
-  business: "Business",
-  web3: "Web3",
-  development: "Training"
-};
-
-/* RENDER PRODUCTS */
+/* Render cards using DOM APIs and textContent to avoid injecting untrusted HTML */
 function renderProducts() {
   const grid = document.getElementById("product-grid");
   const emptyState = document.getElementById("emptyState");
   const resultsText = document.getElementById("resultsText");
   const clearSearch = document.getElementById("clearSearch");
   const filtered = getFilteredProducts();
-
-  grid.innerHTML = "";
-
-  if (filtered.length === 0) {
-    emptyState.classList.remove("hidden");
-  } else {
-    emptyState.classList.add("hidden");
-  }
-
-  if (activeCategory === "all" && !searchTerm) {
-    resultsText.textContent = `Showing all ${products.length} solutions`;
-  } else {
-    resultsText.textContent = `Showing ${filtered.length} solution${filtered.length === 1 ? "" : "s"}`;
-  }
-
+  grid.replaceChildren();
+  emptyState.classList.toggle("hidden", filtered.length !== 0);
+  resultsText.textContent = activeCategory === "all" && !searchTerm
+    ? `Showing all ${products.length} solutions`
+    : `Showing ${filtered.length} solution${filtered.length === 1 ? "" : "s"}`;
   clearSearch.classList.toggle("hidden", !searchTerm);
 
   filtered.forEach(product => {
-    const discussMessage = `Hello eWorldfeeders Global Link,\n\nI am interested in discussing:\n\n${product.name}\n\nI would like to understand how EWF can help me/business with this solution.`;
-    const quoteMessage = `Hello eWorldfeeders Global Link,\n\nI would like to request information and a quotation for:\n\n${product.name}\n\nPlease share the requirements, implementation process and available options.`;
-
-    const discussUrl = whatsappLink(discussMessage);
-    const quoteUrl = whatsappLink(quoteMessage);
-
     const card = document.createElement("article");
     card.className = "glass-card rounded-2xl p-7 card-hover flex flex-col justify-between fade-in";
+    const top = document.createElement("div");
+    const header = document.createElement("div");
+    header.className = "flex items-start justify-between gap-4 mb-5";
+    const iconBox = document.createElement("div");
+    iconBox.className = "w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center text-xl border border-ewf-green/20 shrink-0";
+    const icon = document.createElement("i");
+    icon.className = `fa-solid ${product.icon}`;
+    iconBox.append(icon);
+    const category = document.createElement("span");
+    category.className = "text-[11px] uppercase tracking-wider font-extrabold px-3 py-1 rounded-full bg-ewf-soft text-ewf-green border border-ewf-green/10";
+    category.textContent = categoryLabels[product.category] || product.category;
+    header.append(iconBox, category);
 
-    card.innerHTML = `
-      <div>
-        <div class="flex items-start justify-between gap-4 mb-5">
-          <div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center text-xl border border-ewf-green/20 shrink-0">
-            <i class="fa-solid ${product.icon}"></i>
-          </div>
-          <span class="text-[11px] uppercase tracking-wider font-extrabold px-3 py-1 rounded-full bg-ewf-soft text-ewf-green border border-ewf-green/10">
-            ${categoryLabels[product.category] || product.category}
-          </span>
-        </div>
+    const title = document.createElement("h3");
+    title.className = "text-xl font-extrabold text-ewf-navy mb-2.5 leading-snug";
+    title.textContent = product.name;
+    const description = document.createElement("p");
+    description.className = "text-sm text-slate-600 leading-relaxed";
+    description.textContent = product.description;
 
-        <h3 class="text-xl font-extrabold text-ewf-navy mb-2.5 leading-snug">
-          ${product.name}
-        </h3>
+    const details = document.createElement("div");
+    details.className = "mt-6 bg-ewf-soft/80 rounded-xl p-4 border border-ewf-green/10 space-y-2.5";
+    const ideal = document.createElement("p");
+    ideal.className = "text-xs font-bold text-slate-800";
+    ideal.innerHTML = '<i class="fa-solid fa-user-group text-ewf-green mr-2"></i>';
+    ideal.append(document.createTextNode(`Ideal for: ${product.ideal}`));
+    const delivery = document.createElement("p");
+    delivery.className = "text-xs font-bold text-slate-800";
+    delivery.innerHTML = '<i class="fa-solid fa-layer-group text-ewf-gold mr-2"></i>';
+    delivery.append(document.createTextNode(`Engagement: ${product.delivery}`));
+    details.append(ideal, delivery);
+    top.append(header, title, description, details);
 
-        <p class="text-sm text-slate-600 leading-relaxed">
-          ${product.description}
-        </p>
-
-        <div class="mt-6 bg-ewf-soft/80 rounded-xl p-4 border border-ewf-green/10 space-y-2.5">
-          <div class="flex items-start gap-2.5">
-            <i class="fa-solid fa-user-group text-ewf-green mt-0.5 text-xs"></i>
-            <div>
-              <p class="text-[10px] uppercase tracking-wider font-extrabold text-ewf-green">Ideal For</p>
-              <p class="text-xs font-bold text-slate-800 mt-0.5">${product.ideal}</p>
-            </div>
-          </div>
-
-          <div class="flex items-start gap-2.5">
-            <i class="fa-solid fa-layer-group text-ewf-gold mt-0.5 text-xs"></i>
-            <div>
-              <p class="text-[10px] uppercase tracking-wider font-extrabold text-ewf-green">Engagement</p>
-              <p class="text-xs font-bold text-slate-800 mt-0.5">${product.delivery}</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="mt-6 pt-5 border-t border-slate-100">
-        <div class="grid grid-cols-2 gap-2.5">
-          <a href="${discussUrl}" target="_blank" rel="noopener noreferrer" 
-             class="bg-ewf-soft hover:bg-ewf-green/15 text-ewf-navy font-bold text-xs py-3 px-2 rounded-xl transition-all text-center flex items-center justify-center gap-1.5 border border-ewf-green/10">
-            <i class="fa-brands fa-whatsapp text-ewf-green text-sm"></i> Discuss
-          </a>
-          <a href="${quoteUrl}" target="_blank" rel="noopener noreferrer" 
-             class="bg-ewf-green hover:bg-ewf-forest text-white font-bold text-xs py-3 px-2 rounded-xl transition-all text-center flex items-center justify-center gap-1.5 shadow-sm">
-            Request Quote <i class="fa-solid fa-arrow-right text-[10px]"></i>
-          </a>
-        </div>
-      </div>
-    `;
-
-    grid.appendChild(card);
+    const actions = document.createElement("div");
+    actions.className = "mt-6 pt-5 border-t border-slate-100 grid grid-cols-2 gap-2.5";
+    const discuss = document.createElement("a");
+    discuss.href = whatsappLink(`Hello eWorldfeeders Global Link,\n\nI am interested in discussing ${product.name}. Please help me understand how EWF can support my requirement.`);
+    discuss.target = "_blank"; discuss.rel = "noopener noreferrer";
+    discuss.className = "bg-ewf-soft hover:bg-ewf-green/15 text-ewf-navy font-bold text-xs py-3 px-2 rounded-xl transition text-center";
+    discuss.innerHTML = '<i class="fa-brands fa-whatsapp text-ewf-green mr-1"></i>Discuss';
+    const quote = document.createElement("a");
+    quote.href = whatsappLink(`Hello eWorldfeeders Global Link,\n\nI would like to request a human consultation and quotation for ${product.name}. Please discuss the requirements, scope and available options with me.`);
+    quote.target = "_blank"; quote.rel = "noopener noreferrer";
+    quote.className = "bg-ewf-green hover:bg-ewf-forest text-white font-bold text-xs py-3 px-2 rounded-xl transition text-center";
+    quote.textContent = "Request Consultation";
+    actions.append(discuss, quote);
+    card.append(top, actions);
+    grid.append(card);
   });
 }
 
-/* CATEGORY FILTER */
 document.querySelectorAll(".cat-btn").forEach(button => {
   button.addEventListener("click", () => {
     activeCategory = button.dataset.category;
-
     document.querySelectorAll(".cat-btn").forEach(btn => {
       btn.classList.remove("category-active");
-      btn.classList.add("bg-white", "text-slate-700");
+      btn.classList.add("bg-white","text-slate-700");
     });
-
-    button.classList.remove("bg-white", "text-slate-700");
     button.classList.add("category-active");
-
+    button.classList.remove("bg-white","text-slate-700");
     renderProducts();
-
-    document.getElementById("marketplace").scrollIntoView({
-      behavior: "smooth",
-      block: "start"
-    });
   });
 });
 
-/* SEARCH */
 const searchInput = document.getElementById("searchInput");
 searchInput.addEventListener("input", event => {
   searchTerm = event.target.value.trim();
   renderProducts();
 });
-
-/* CLEAR SEARCH */
 document.getElementById("clearSearch").addEventListener("click", () => {
   searchInput.value = "";
   searchTerm = "";
@@ -1262,33 +628,171 @@ document.getElementById("clearSearch").addEventListener("click", () => {
   searchInput.focus();
 });
 
-/* MOBILE MENU */
+/* Mobile navigation */
 const menuButton = document.getElementById("menuButton");
 const mobileMenu = document.getElementById("mobileMenu");
 const menuIcon = document.getElementById("menuIcon");
-
 menuButton.addEventListener("click", () => {
   const isOpen = mobileMenu.classList.toggle("open");
-  menuButton.setAttribute("aria-expanded", isOpen);
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+  menuButton.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
   menuIcon.className = isOpen ? "fa-solid fa-xmark text-xl" : "fa-solid fa-bars text-xl";
 });
+document.querySelectorAll(".mobile-link").forEach(link => link.addEventListener("click", () => {
+  mobileMenu.classList.remove("open");
+  menuButton.setAttribute("aria-expanded","false");
+  menuButton.setAttribute("aria-label","Open navigation menu");
+  menuIcon.className = "fa-solid fa-bars text-xl";
+}));
 
-/* CLOSE MOBILE MENU AFTER LINK CLICK */
-document.querySelectorAll(".mobile-link").forEach(link => {
-  link.addEventListener("click", () => {
-    mobileMenu.classList.remove("open");
-    menuButton.setAttribute("aria-expanded", "false");
-    menuIcon.className = "fa-solid fa-bars text-xl";
-  });
+/* Assistant UI */
+const chatPanel = document.getElementById("chatPanel");
+const chatToggle = document.getElementById("chatToggle");
+const chatClose = document.getElementById("chatClose");
+const chatMessages = document.getElementById("chatMessages");
+const chatForm = document.getElementById("chatForm");
+const chatInput = document.getElementById("chatInput");
+const chatWhatsApp = document.getElementById("chatWhatsApp");
+
+function setChatOpen(open) {
+  chatPanel.classList.toggle("open", open);
+  chatPanel.classList.toggle("closed", !open);
+  chatPanel.setAttribute("aria-hidden", String(!open));
+  chatToggle.setAttribute("aria-expanded", String(open));
+  chatToggle.setAttribute("aria-label", open ? "Close EWF virtual assistant" : "Open EWF virtual assistant");
+  if (open) setTimeout(() => chatInput.focus(), 100);
+}
+chatToggle.addEventListener("click", () => setChatOpen(!chatPanel.classList.contains("open")));
+chatClose.addEventListener("click", () => setChatOpen(false));
+
+function addChatMessage(text, sender = "bot", linkUrl = "") {
+  const wrapper = document.createElement("div");
+  wrapper.className = `chat-message ${sender === "user" ? "ml-auto" : "mr-auto"}`;
+  const bubble = document.createElement("div");
+  bubble.className = sender === "user"
+    ? "chat-bubble bg-ewf-green text-white rounded-2xl rounded-tr-sm p-3 text-sm shadow-sm"
+    : "chat-bubble bg-white border border-slate-200 rounded-2xl rounded-tl-sm p-3 text-sm text-slate-700 shadow-sm";
+  bubble.textContent = text;
+  wrapper.append(bubble);
+  if (linkUrl) {
+    const link = document.createElement("a");
+    link.href = linkUrl; link.target = "_blank"; link.rel = "noopener noreferrer";
+    link.className = "mt-2 inline-flex items-center gap-2 text-sm font-extrabold text-ewf-green";
+    link.innerHTML = '<i class="fa-brands fa-whatsapp"></i>Chat with the EWF human team';
+    wrapper.append(link);
+  }
+  chatMessages.append(wrapper);
+  chatMessages.scrollTop = chatMessages.scrollHeight;
+}
+
+function normaliseText(text) {
+  return text.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu," ").replace(/\s+/g," ").trim();
+}
+
+const pricingTerms = /\b(price|prices|pricing|cost|costs|how much|quotation|quote|fee|fees|payment|pay|paid|transfer|account number|bank|transaction|refund|invoice|discount|negotiate|negotiation|budget)\b/i;
+const transactionTerms = /\b(payment|pay|paid|transfer|account number|bank details|transaction|refund|invoice|receipt|deposit)\b/i;
+const privateTerms = /\b(password|pin|otp|one time password|card number|cvv|secret key|login details)\b/i;
+
+function assistantResponse(raw) {
+  const q = normaliseText(raw);
+  if (privateTerms.test(raw)) {
+    return {
+      text:"For your security, please do not share passwords, PINs, OTPs, card details or secret credentials here. This assistant cannot handle confidential account information. Please contact an authorised EWF representative through WhatsApp for appropriate human assistance.",
+      whatsapp:true
+    };
+  }
+  if (pricingTerms.test(raw) || transactionTerms.test(raw)) {
+    return {
+      text:"Thank you for your interest. EWF handles all prices, quotations, discounts, payment instructions, transactions and negotiations directly through its human team. This ensures that your requirements, project scope and current commercial terms are properly reviewed. Please continue on the official EWF WhatsApp channel. Do not send money to an account supplied by an unverified person.",
+      whatsapp:true,
+      message:`Hello eWorldfeeders Global Link,\n\nI used the EWF website assistant and would like to speak with a team member about:\n${raw}\n\nPlease assist me with the official details and next steps.`
+    };
+  }
+  if (/\b(hello|hi|hey|good morning|good afternoon|good evening)\b/.test(q)) {
+    return {text:"Hello and welcome to eWorldfeeders Global Link. I can help you understand our company, business automation, websites, AI solutions, AgroTech, renewable energy, training, partnerships and ecosystem platforms. What would you like to know?"};
+  }
+  if (/\b(what does ewf do|what is ewf|about ewf|about eworldfeeders|company|who are you|who is ewf)\b/.test(q)) {
+    return {text:"eWorldfeeders Global Link (EWF) is a Nigerian innovative and technology-driven enterprise building and coordinating practical solutions across technology, AI, business automation, agriculture, renewable energy, FinTech automation, digital transformation and human development. EWF connects people, technology, knowledge and strategic partnerships to address real-world needs. For specialised ICT implementation, EWF collaborates with eMicro Multipurpose ICT Firm (EMIF)."};
+  }
+  if (/\b(automation|automate|pos|inventory|stock|sales record|business management|business software|retail|supermarket)\b/.test(q)) {
+    return {text:"EWF Business Automation helps businesses organise and improve daily operations. Relevant options include POS and inventory management, sales and expense records, stock monitoring, customer and supplier records, business reporting and workflow automation. We can begin with a free preliminary Business Automation Assessment. Tell us your business type and the challenge you want to solve. For implementation scope and pricing, our human team will assist on WhatsApp."};
+  }
+  if (/\b(website|web design|online store|ecommerce|landing page|domain)\b/.test(q)) {
+    return {text:"EWF supports professional responsive business websites, landing pages, online stores, digital company profiles and enquiry systems. The appropriate structure depends on your organisation, goals, content and required features. Share your requirements with the EWF team for a human consultation and quotation."};
+  }
+  if (/\b(ai|artificial intelligence|chatbot|virtual assistant|prompt engineering)\b/.test(q)) {
+    return {text:"EWF works with practical AI adoption, AI Prompt Engineering, AI business training, AI-assisted workflows and customer-facing website assistants. An AI assistant can help answer routine questions and direct sensitive, transactional or commercial enquiries to a human representative. EWF can discuss a solution based on your business needs."};
+  }
+  if (/\b(agro|agriculture|farm|farmer|agrotech|agro partners)\b/.test(q)) {
+    return {text:"EWF's AgroTech focus includes farm digitisation, technology-enabled agricultural development, agricultural market linkages and partnerships connecting farmers, processors, distributors and other stakeholders. Explore the EWF Agro Partners platform at https://ewfpartners.netlify.app/."};
+  }
+  if (/\b(solar|energy|renewable|inverter|battery|panel)\b/.test(q)) {
+    return {text:"EWF's renewable energy focus includes solar energy assessment, system sizing and design support, clean-energy projects and implementation partnerships. Actual system recommendations depend on load requirements, usage patterns, location and equipment specifications. You can also explore the Renewable Energy Studio at https://ewfrenewableenergystudio.netlify.app/."};
+  }
+  if (/\b(fintech|cooperative|loan|savings|shares|financial records)\b/.test(q)) {
+    return {text:"EWF explores FinTech automation and digital tools for cooperative and organisational records, member management, savings, loans, shares, transactions and reporting. Any proposed system is scoped to the organisation's requirements and appropriate controls."};
+  }
+  if (/\b(training|academy|learn|course|student|education|prompt engineering course)\b/.test(q)) {
+    return {text:"EWF Academy focuses on practical digital and technology skills, including AI Prompt Engineering, software development and digital innovation. Visit https://ewf-edu.netlify.app/ to explore the Academy and its learning initiatives. For current enrolment, availability and fees, please contact the human team on WhatsApp."};
+  }
+  if (/\b(partner|partnership|referral|collaborat|invest|investor)\b/.test(q)) {
+    return {text:"EWF welcomes suitable collaboration across technology, business development, education, agriculture and renewable energy. Referral or commercial partnership terms are discussed directly and confirmed for eligible projects. Explore the partnership information at https://eworldfeedersgloballink.netlify.app/#partner or contact the EWF team."};
+  }
+  if (/\b(contact|whatsapp|phone|email|address|location|reach|talk to someone|human|representative)\b/.test(q)) {
+    return {text:"You can reach eWorldfeeders Global Link through WhatsApp at +234 806 233 1041 or by email at eworldfeedersgloballink@gmail.com. The EWF team can help with project requirements, consultations, quotations and other enquiries.",whatsapp:true};
+  }
+  if (/\b(where|operate|okene|abuja|nigeria|location|nationwide)\b/.test(q)) {
+    return {text:"EWF's customer acquisition and engagement strategy prioritises Okene - Middlebelt Region, Abuja and the FCT, and remote service delivery to customers across Nigeria. Availability of physical visits or on-site implementation depends on the project and must be confirmed with the EWF team."};
+  }
+  if (/\b(marketplace|ecosystem|links|platforms|website links)\b/.test(q)) {
+    return {text:"You can explore EWF's ecosystem here:\n• Main website: https://eworldfeedersgloballink.netlify.app/\n• Solution Marketplace: https://ewfsolutionmarketplace.netlify.app/\n• EWF Academy: https://ewf-edu.netlify.app/\n• Agro Partners: https://ewfpartners.netlify.app/\n• Renewable Energy Studio: https://ewfrenewableenergystudio.netlify.app/\n• WhatsApp Channel: https://whatsapp.com/channel/0029VbCdIrCIyPtbteaLIl0j"};
+  }
+  if (/\b(customer|marketing|more customers|sales|grow my business|visibility|advertising|comeback|retention)\b/.test(q)) {
+    return {text:"EWF's business growth approach combines digital visibility, customer enquiry pathways, business automation and customer retention. Depending on your needs, we can help with websites, lead capture, customer records, follow-up workflows, digital marketing support and customer comeback campaigns. Tell us your business type and main growth challenge so we can identify a suitable starting point."};
+  }
+  return {
+    text:"Thank you for your question. I can provide general information about EWF, our business automation services, websites, AI, AgroTech, renewable energy, FinTech, training, partnerships and ecosystem platforms. I do not want to guess or give you inaccurate information. Please send your specific enquiry to the EWF human team on WhatsApp for confirmation.",
+    whatsapp:true,
+    message:`Hello EWF team,\n\nI have a question from the EWF website assistant that needs human clarification:\n${raw}`
+  };
+}
+
+function handleChatQuestion(question) {
+  const clean = question.trim();
+  if (!clean) return;
+  addChatMessage(clean,"user");
+  chatInput.value = "";
+  const response = assistantResponse(clean);
+  addChatMessage(response.text,"bot",response.whatsapp ? whatsappLink(response.message || `Hello EWF, I need human assistance with this enquiry: ${clean}`) : "");
+  if (response.whatsapp) {
+    chatWhatsApp.href = whatsappLink(response.message || `Hello EWF, I need human assistance with this enquiry: ${clean}`);
+  }
+}
+chatForm.addEventListener("submit", event => {
+  event.preventDefault();
+  handleChatQuestion(chatInput.value);
+});
+chatInput.addEventListener("keydown", event => {
+  if (event.key === "Enter" && !event.shiftKey) {
+    event.preventDefault();
+    chatForm.requestSubmit();
+  }
+});
+document.querySelectorAll(".quick-question").forEach(button => {
+  button.addEventListener("click", () => handleChatQuestion(button.dataset.question || ""));
 });
 
-/* YEAR & COUNT */
+/* Footer year and marketplace count */
 document.getElementById("year").textContent = new Date().getFullYear();
-document.getElementById("solutionCount").textContent = products.length + "+";
+document.getElementById("solutionCount").textContent = `${products.length}+`;
 
-/* INITIALIZE */
-renderProducts();
+/* Initial render and safe error reporting */
+try {
+  renderProducts();
+} catch (error) {
+  console.error("EWF marketplace initialisation error:", error);
+  document.getElementById("resultsText").textContent = "The marketplace could not load. Please contact EWF on WhatsApp.";
+}
 </script>
-
 </body>
 </html>
