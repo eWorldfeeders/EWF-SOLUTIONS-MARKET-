@@ -69,9 +69,9 @@
     .mobile-menu.open { max-height:650px; }
     .fade-in { animation:fadeIn .35s ease both; }
     @keyframes fadeIn { from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)} }
-    .chat-panel { transform-origin:bottom right; transition:opacity .2s ease,transform .2s ease,visibility .2s ease; }
+    .chat-panel { width:min(92vw,390px);max-height:0;height:0;overflow:hidden;transform-origin:bottom right;transition:max-height .3s ease,height .3s ease,opacity .2s ease,transform .2s ease,visibility .2s ease; }
     .chat-panel.closed { opacity:0;transform:translateY(12px) scale(.97);visibility:hidden;pointer-events:none; }
-    .chat-panel.open { opacity:1;transform:translateY(0) scale(1);visibility:visible;pointer-events:auto; }
+    .chat-panel.open { height:min(74vh,590px);max-height:min(74vh,590px);opacity:1;transform:translateY(0) scale(1);visibility:visible;pointer-events:auto; }
     .chat-scroll { scrollbar-width:thin;scrollbar-color:#b7d8c4 transparent; }
     .chat-bubble { overflow-wrap:anywhere;white-space:pre-wrap; }
     .chat-bubble a { color:#00843D;text-decoration:underline;font-weight:700; }
@@ -337,11 +337,12 @@
 <!-- CUSTOMER ACQUISITION & MARKETS -->
 <section class="py-20 bg-white">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="max-w-3xl mx-auto text-center mb-12"><span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">Where We Engage</span><h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4">Local Understanding, Nationwide Reach</h2><p class="text-slate-600 mt-4">EWF combines direct engagement, remote consultations, demonstrations and partnerships to support businesses across different markets</p></div>
-    <div class="grid md:grid-cols-3 gap-6">
+    <div class="max-w-3xl mx-auto text-center mb-12"><span class="text-ewf-green font-extrabold text-xs uppercase tracking-widest bg-ewf-soft px-3 py-1.5 rounded-md border border-ewf-green/20">Where We Engage</span><h2 class="text-3xl md:text-4xl font-extrabold text-ewf-navy mt-4">Local Understanding, Global Reach</h2><p class="text-slate-600 mt-4">EWF combines local engagement with remote consultations, digital delivery and partnerships for businesses and organisations across Nigeria and internationally.</p></div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
       <article class="glass-card rounded-2xl p-7 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5"><i class="fa-solid fa-location-dot text-xl"></i></div><h3 class="text-xl font-extrabold text-ewf-navy mb-2">Okene - Middlebelt Region</h3><p class="text-sm text-slate-600 leading-relaxed mb-4">Direct business visits, demonstrations and referral relationships for retailers, schools, pharmacies, hospitality businesses, cooperatives and SMEs.</p><span class="text-xs font-extrabold uppercase tracking-wider text-ewf-green">Community business engagement</span></article>
       <article class="glass-card rounded-2xl p-7 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5"><i class="fa-solid fa-building text-xl"></i></div><h3 class="text-xl font-extrabold text-ewf-navy mb-2">Abuja & FCT</h3><p class="text-sm text-slate-600 leading-relaxed mb-4">Corporate presentations and partnerships for institutions, NGOs, professional firms, real estate, logistics and growing organisations.</p><span class="text-xs font-extrabold uppercase tracking-wider text-ewf-green">Corporate and institutional engagement</span></article>
       <article class="glass-card rounded-2xl p-7 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5"><i class="fa-solid fa-globe text-xl"></i></div><h3 class="text-xl font-extrabold text-ewf-navy mb-2">Across Nigeria</h3><p class="text-sm text-slate-600 leading-relaxed mb-4">Online enquiries, remote demonstrations, digital delivery and referral partnerships for SMEs, startups and organisations nationwide.</p><span class="text-xs font-extrabold uppercase tracking-wider text-ewf-green">Nationwide digital reach</span></article>
+      <article class="glass-card rounded-2xl p-7 card-hover"><div class="w-12 h-12 rounded-xl bg-ewf-soft text-ewf-green flex items-center justify-center mb-5"><i class="fa-solid fa-earth-africa text-xl"></i></div><h3 class="text-xl font-extrabold text-ewf-navy mb-2">International & Global</h3><p class="text-sm text-slate-600 leading-relaxed mb-4">Remote consultations, digital solutions and collaboration opportunities for international businesses, organisations and partners, subject to project scope and local requirements.</p><span class="text-xs font-extrabold uppercase tracking-wider text-ewf-green">Worldwide digital engagement</span></article>
     </div>
   </div>
 </section>
@@ -438,8 +439,8 @@
 </footer>
 
 <!-- VIRTUAL EWF ASSISTANT -->
-<div class="fixed bottom-5 right-5 z-[70] flex flex-col items-end gap-3 pointer-events-none">
-  <section id="chatPanel" class="chat-panel closed pointer-events-auto w-[min(92vw,390px)] h-[min(74vh,590px)] bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col" aria-label="EWF virtual assistant" aria-hidden="true">
+<div class="w-full px-4 py-6 flex flex-col items-end gap-3">
+  <section id="chatPanel" class="chat-panel closed pointer-events-auto w-[min(92vw,390px)] bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden flex flex-col" aria-label="EWF virtual assistant" aria-hidden="true">
     <div class="bg-ewf-navy text-white p-4 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3">
         <div class="w-11 h-11 rounded-xl bg-ewf-green flex items-center justify-center text-xl"><i class="fa-solid fa-robot"></i></div>
